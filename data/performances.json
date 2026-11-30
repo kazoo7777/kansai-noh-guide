@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026年11月29日 10:49",
+  "updatedAt": "2026年11月30日 11:23",
   "totalCount": 109,
-  "kansaiCount": 66,
-  "newCount": 22,
+  "kansaiCount": 67,
+  "newCount": 5,
   "sources": [
     {
       "name": "大槻能楽堂",
-      "count": 19,
+      "count": 18,
       "status": "ok"
     },
     {
@@ -16,12 +16,12 @@
     },
     {
       "name": "朝陽会館",
-      "count": 2,
+      "count": 1,
       "status": "ok"
     },
     {
       "name": "京都観世会館",
-      "count": 20,
+      "count": 24,
       "status": "ok"
     },
     {
@@ -41,7 +41,7 @@
     },
     {
       "name": "湊川神社 神能殿",
-      "count": 3,
+      "count": 2,
       "status": "ok"
     },
     {
@@ -62,121 +62,6 @@
   ],
   "performances": [
     {
-      "id": "a34613af3576",
-      "title": "浩太郎の会",
-      "date": "2026-11-29",
-      "dateLabel": "2026年11月29日(日)",
-      "time": "",
-      "venue": "京都観世会館",
-      "prefecture": "京都",
-      "region": "関西",
-      "programs": [],
-      "price": "",
-      "tags": [
-        "観世流",
-        "有料公演"
-      ],
-      "summary": "京都観世会館での有料公演です。",
-      "url": "https://kyoto-kanze.jp/show_info/20261129show_meeting/",
-      "source": "京都観世会館",
-      "image": "",
-      "firstSeen": ""
-    },
-    {
-      "id": "22c20b400cf1",
-      "title": "nOh×bAr 第4回",
-      "date": "2026-11-29",
-      "dateLabel": "2026年11月29日(日)",
-      "time": "",
-      "venue": "朝陽会館",
-      "prefecture": "大阪",
-      "region": "関西",
-      "programs": [],
-      "price": "",
-      "tags": [
-        "朝陽会館",
-        "観世流"
-      ],
-      "summary": "能楽師とバーテンダーによる伝統芸能 × オーセンティックバー異色のコラボイベント謡を鑑賞しながらお酒を嗜む贅沢な空間能は室町時代から650年続く世界最古の舞台芸術連綿と続く長い歴史にバーテンダーが謡のテーマに合わせた一杯をご提供バーテンダーならではの謡の解釈と能楽師による実演と...",
-      "url": "https://choyokaikan.com/news/20261129_nohbar/",
-      "source": "朝陽会館",
-      "image": "https://choyokaikan.com/wp-content/uploads/2026/11/20261129_nohxbar_choyo-80x70.png",
-      "firstSeen": "2026-11-29"
-    },
-    {
-      "id": "279e09baf403",
-      "title": "日本舞踊 第１４回 英の会",
-      "date": "2026-11-29",
-      "dateLabel": "2026年11月29日(日)",
-      "time": "",
-      "venue": "湊川神社 神能殿",
-      "prefecture": "兵庫",
-      "region": "関西",
-      "programs": [],
-      "price": "",
-      "tags": [
-        "湊川神社 神能殿",
-        "日本舞踊"
-      ],
-      "summary": "主催：伊勢志賀山流 英の会",
-      "url": "https://www.minatogawajinja.or.jp/shinnouden/event/11525/",
-      "source": "湊川神社 神能殿",
-      "image": "https://www.minatogawajinja.or.jp/wp-content/uploads/2024/02/石橋5-300x190.jpg",
-      "firstSeen": ""
-    },
-    {
-      "id": "791533bd9b98",
-      "title": "桐光の能 特別公演 道成寺 披キ 狩野祐一",
-      "date": "2026-11-29",
-      "dateLabel": "2026年11月29日(日)",
-      "time": "13:00（開場12:00）",
-      "venue": "喜多能楽堂",
-      "prefecture": "東京",
-      "region": "全国",
-      "programs": [
-        "舞囃子「邯鄲」狩野了一",
-        "狂言「福の神」山本東次郎",
-        "仕舞「松風」香川靖嗣",
-        "仕舞「船弁慶」塩津哲生",
-        "能「道成寺」狩野祐一"
-      ],
-      "price": "",
-      "tags": [
-        "編集部のイレコミ！"
-      ],
-      "summary": "舞囃子「邯鄲」狩野了一 / 狂言「福の神」山本東次郎 / 仕舞「松風」香川靖嗣 / 仕舞「船弁慶」塩津哲生 / 能「道成寺」狩野祐一",
-      "url": "https://nohgoyomi.com/performances/%e6%a1%90%e5%85%89%e3%81%ae%e8%83%bd%e3%80%80%e7%89%b9%e5%88%a5%e5%85%ac%e6%bc%94%e3%80%80%e9%81%93%e6%88%90%e5%af%ba%e3%80%80%e6%8a%ab%e3%82%ad%e3%80%80%e7%8b%a9%e9%87%8e%e7%a5%90%e4%b8%80/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/08/1-6.jpeg",
-      "firstSeen": ""
-    },
-    {
-      "id": "c4d226b3696d",
-      "title": "第五回 能meets能「安宅」",
-      "date": "2026-11-29",
-      "dateLabel": "2026年11月29日(日)",
-      "time": "14:00",
-      "venue": "大槻能楽堂",
-      "prefecture": "大阪",
-      "region": "関西",
-      "programs": [
-        "仕舞「二人静」武田文志 武田祥照",
-        "仕舞「碇潜」大槻裕一",
-        "解説 木ノ下裕一",
-        "仕舞「屋島」山階彌右衛門",
-        "能「安宅」林本大"
-      ],
-      "price": "【前売】SS席12,000円 S席10,000円 A席8,000円 B席4,000円 / ※当日券1,000円アップ / ※前売りで予定枚数に達した場合は当日券の販売はございません。",
-      "tags": [
-        "大槻能楽堂"
-      ],
-      "summary": "仕舞「二人静」武田文志 武田祥照 仕舞「碇潜」大槻裕一 解説 木ノ下裕一 仕舞「屋島」山階彌右衛門 能「安宅」林本大",
-      "url": "https://noh-kyogen.com/schedule/?cal_year=2026&cal_month=11#event-2939",
-      "source": "大槻能楽堂",
-      "image": "",
-      "firstSeen": "2026-11-29"
-    },
-    {
       "id": "b3ff38fa51f4",
       "title": "村治佳織 ギターリサイタル",
       "date": "2026-12-01",
@@ -192,7 +77,7 @@
         "有料公演"
       ],
       "summary": "京都観世会館での有料公演です。",
-      "url": "https://kyoto-kanze.jp/show_info/20261201show_meeting/",
+      "url": "https://kyoto-kanze.jp/show_info/schedule/",
       "source": "京都観世会館",
       "image": "",
       "firstSeen": ""
@@ -2584,6 +2469,111 @@
       "source": "西宮能楽堂",
       "image": "https://nishinomiya-noh.jp/wp/wp-content/uploads/2026/11/27_02-scaled.jpg",
       "firstSeen": ""
+    },
+    {
+      "id": "d4bb84763909",
+      "title": "ＫＹＯＴＯ de petit 能",
+      "date": "2027-02-10",
+      "dateLabel": "2027年2月10日(水)",
+      "time": "",
+      "venue": "京都観世会館",
+      "prefecture": "京都",
+      "region": "関西",
+      "programs": [],
+      "price": "",
+      "tags": [
+        "観世流",
+        "有料公演"
+      ],
+      "summary": "京都観世会館での有料公演です。",
+      "url": "https://kyoto-kanze.jp/show_info/20270210show_meeting/",
+      "source": "京都観世会館",
+      "image": "",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "a8a1ad8d5b23",
+      "title": "第213回 考究会",
+      "date": "2027-02-11",
+      "dateLabel": "2027年2月11日(木)",
+      "time": "",
+      "venue": "京都観世会館",
+      "prefecture": "京都",
+      "region": "関西",
+      "programs": [],
+      "price": "",
+      "tags": [
+        "観世流",
+        "無料公演"
+      ],
+      "summary": "京都観世会館での無料公演です。",
+      "url": "https://kyoto-kanze.jp/show_info/schedule/",
+      "source": "京都観世会館",
+      "image": "",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "1381b5a649b1",
+      "title": "保親浦声会",
+      "date": "2027-02-14",
+      "dateLabel": "2027年2月14日(日)",
+      "time": "",
+      "venue": "京都観世会館",
+      "prefecture": "京都",
+      "region": "関西",
+      "programs": [],
+      "price": "",
+      "tags": [
+        "観世流",
+        "無料公演"
+      ],
+      "summary": "京都観世会館での無料公演です。",
+      "url": "https://kyoto-kanze.jp/show_info/schedule/",
+      "source": "京都観世会館",
+      "image": "",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "99ebcccdae99",
+      "title": "第７２回 同明会能",
+      "date": "2027-02-27",
+      "dateLabel": "2027年2月27日(土)",
+      "time": "",
+      "venue": "京都観世会館",
+      "prefecture": "京都",
+      "region": "関西",
+      "programs": [],
+      "price": "",
+      "tags": [
+        "観世流",
+        "有料公演"
+      ],
+      "summary": "京都観世会館での有料公演です。",
+      "url": "https://kyoto-kanze.jp/show_info/20270227show_meeting/",
+      "source": "京都観世会館",
+      "image": "",
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "4e43fba095d7",
+      "title": "京都観世会 ２月例会",
+      "date": "2027-02-28",
+      "dateLabel": "2027年2月28日(日)",
+      "time": "",
+      "venue": "京都観世会館",
+      "prefecture": "京都",
+      "region": "関西",
+      "programs": [],
+      "price": "",
+      "tags": [
+        "観世流",
+        "京都観世会自主公演"
+      ],
+      "summary": "京都観世会館での京都観世会自主公演です。",
+      "url": "https://kyoto-kanze.jp/show_info/20270228show_meeting/",
+      "source": "京都観世会館",
+      "image": "",
+      "firstSeen": "2026-11-30"
     },
     {
       "id": "998ecdeb6de4",
