@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026年12月01日 18:42",
-  "totalCount": 117,
-  "kansaiCount": 75,
-  "newCount": 9,
+  "updatedAt": "2026年12月03日 01:33",
+  "totalCount": 113,
+  "kansaiCount": 73,
+  "newCount": 1,
   "sources": [
     {
       "name": "大槻能楽堂",
@@ -21,7 +21,7 @@
     },
     {
       "name": "京都観世会館",
-      "count": 24,
+      "count": 23,
       "status": "ok"
     },
     {
@@ -51,125 +51,16 @@
     },
     {
       "name": "能楽協会",
-      "count": 3,
+      "count": 1,
       "status": "ok"
     },
     {
       "name": "能暦",
-      "count": 50,
+      "count": 49,
       "status": "ok"
     }
   ],
   "performances": [
-    {
-      "id": "b3ff38fa51f4",
-      "title": "村治佳織 ギターリサイタル",
-      "date": "2026-12-01",
-      "dateLabel": "2026年12月1日(火)",
-      "time": "",
-      "venue": "京都観世会館",
-      "prefecture": "京都",
-      "region": "関西",
-      "programs": [],
-      "price": "",
-      "tags": [
-        "観世流",
-        "有料公演"
-      ],
-      "summary": "京都観世会館での有料公演です。",
-      "url": "https://kyoto-kanze.jp/show_info/schedule/",
-      "source": "京都観世会館",
-      "image": "",
-      "firstSeen": ""
-    },
-    {
-      "id": "e9b1f66bb60c",
-      "title": "長谷寺の声明と能楽 大般若～一期一会の響き～",
-      "date": "2026-12-01",
-      "dateLabel": "2026年12月1日(火)",
-      "time": "",
-      "venue": "公式サイト参照",
-      "prefecture": "奈良",
-      "region": "関西",
-      "programs": [],
-      "price": "",
-      "tags": [
-        "能楽協会主催"
-      ],
-      "summary": "null",
-      "url": "https://www.nohgaku.or.jp/performance/iga_202612",
-      "source": "能楽協会",
-      "image": "https://www.nohgaku.or.jp/hubfs/261206%E9%95%B7%E8%B0%B7%E5%AF%BA%E5%A3%B0%E6%98%8E%E3%81%A8%E8%83%BD%E6%A5%BD.jpg",
-      "firstSeen": ""
-    },
-    {
-      "id": "d3d6e7b10031",
-      "title": "土佐の「こじゃんと」能楽プロジェクト 能楽公演2026（12月）",
-      "date": "2026-12-01",
-      "dateLabel": "2026年12月1日(火)",
-      "time": "",
-      "venue": "公式サイト参照",
-      "prefecture": "高知",
-      "region": "全国",
-      "programs": [],
-      "price": "",
-      "tags": [
-        "能楽協会主催"
-      ],
-      "summary": "",
-      "url": "https://www.nohgaku.or.jp/performance/kojanto_202612",
-      "source": "能楽協会",
-      "image": "https://track-na2.hubspot.com/__ptq.gif?a=6654828&amp;k=14&amp;r=https%3A%2F%2Fwww.nohgaku.or.jp%2Fperformance%2Fkojanto_202612&amp;bu=https%253A%252F%252Fwww.nohgaku.or.jp%252Fperformance&amp;bvt=rss",
-      "firstSeen": ""
-    },
-    {
-      "id": "71b9d0b27f0f",
-      "title": "第六十七回 響の会",
-      "date": "2026-12-01",
-      "dateLabel": "2026年12月1日(火)",
-      "time": "18:30（開場18:00）",
-      "venue": "銕仙会能楽研修所",
-      "prefecture": "東京",
-      "region": "全国",
-      "programs": [
-        "狂言「木六駄」山本泰太郎",
-        "能「鉢木」清水寛二"
-      ],
-      "price": "",
-      "tags": [
-        "学生割引あり"
-      ],
-      "summary": "狂言「木六駄」山本泰太郎 / 能「鉢木」清水寛二",
-      "url": "https://nohgoyomi.com/performances/%e7%ac%ac%e5%85%ad%e5%8d%81%e4%b8%83%e5%9b%9e%e3%80%80%e9%9f%bf%e3%81%ae%e4%bc%9a/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/08/1-11-768x1087.jpeg",
-      "firstSeen": ""
-    },
-    {
-      "id": "bd265115eded",
-      "title": "国立能楽堂 12月定例公演 縄綯・遊行柳",
-      "date": "2026-12-02",
-      "dateLabel": "2026年12月2日(水)",
-      "time": "13:00（開場12:00）",
-      "venue": "国立能楽堂",
-      "prefecture": "東京",
-      "region": "全国",
-      "programs": [
-        "狂言「縄綯」高野和憲",
-        "能「遊行柳青柳之舞・朽木留」観世清和"
-      ],
-      "price": "",
-      "tags": [
-        "初心者オススメ",
-        "多国語対応あり",
-        "学生割引あり"
-      ],
-      "summary": "狂言「縄綯」高野和憲 / 能「遊行柳青柳之舞・朽木留」観世清和",
-      "url": "https://nohgoyomi.com/performances/%e5%9b%bd%e7%ab%8b%e8%83%bd%e6%a5%bd%e5%a0%82%e3%80%8012%e6%9c%88%e5%ae%9a%e4%be%8b%e5%85%ac%e6%bc%94/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/R0812_omo.jpg",
-      "firstSeen": ""
-    },
     {
       "id": "e7a2973d5311",
       "title": "野村万作・萬斎・裕基 狂言三代の夕べ",
@@ -2056,6 +1947,32 @@
       "source": "大槻能楽堂",
       "image": "",
       "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "50bd2b2ed5dd",
+      "title": "国立能楽堂 1月定例公演 神歌・文蔵・邯鄲",
+      "date": "2027-01-06",
+      "dateLabel": "2027年1月6日(水)",
+      "time": "13:00（開場12:00）",
+      "venue": "国立能楽堂",
+      "prefecture": "東京",
+      "region": "全国",
+      "programs": [
+        "素謡「神歌」観世恭秀",
+        "狂言「文蔵」三宅右矩",
+        "能「邯鄲」佐野登"
+      ],
+      "price": "",
+      "tags": [
+        "初心者オススメ",
+        "多国語対応あり",
+        "学生割引あり"
+      ],
+      "summary": "素謡「神歌」観世恭秀 / 狂言「文蔵」三宅右矩 / 能「邯鄲」佐野登",
+      "url": "https://nohgoyomi.com/performances/%e5%9b%bd%e7%ab%8b%e8%83%bd%e6%a5%bd%e5%a0%82%e3%80%801%e6%9c%88%e5%ae%9a%e4%be%8b%e5%85%ac%e6%bc%94/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/11/R0901_omo.jpg",
+      "firstSeen": "2026-12-03"
     },
     {
       "id": "5fc8ed88491c",
