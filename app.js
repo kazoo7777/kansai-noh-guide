@@ -101,6 +101,24 @@
     return diffDays >= 0 && diffDays < NEW_DAYS;
   }
 
+  // 登録日(YYYY-MM-DD)を表示用に整形するヘルパー
+  function formatSeenShort(fs) {
+    if (!fs || !/^\d{4}-\d{2}-\d{2}$/.test(fs)) return "";
+    const [, m, d] = fs.split("-").map(Number);
+    return `${m}/${d}`;
+  }
+
+  function formatSeenSlash(fs) {
+    if (!fs || !/^\d{4}-\d{2}-\d{2}$/.test(fs)) return "";
+    return fs.replace(/-/g, "/");
+  }
+
+  function formatSeenJa(fs) {
+    if (!fs || !/^\d{4}-\d{2}-\d{2}$/.test(fs)) return fs || "";
+    const [y, m, d] = fs.split("-").map(Number);
+    return `${y}年${m}月${d}日`;
+  }
+
   // お気に入りの読み込み・保存
   function loadFavorites() {
     try {
@@ -253,9 +271,13 @@
     const wdClass = dow === 0 ? "is-sun" : dow === 6 ? "is-sat" : "";
     const isFav = state.favorites.has(item.id);
     const isNew = isNewPerformance(item);
+    const seenShort = formatSeenShort(item.firstSeen);
+    const seenSlash = formatSeenSlash(item.firstSeen);
     const prefClass = item.region === "関西" ? "badge-kansai" : "badge-other";
 
-    const newBadgeHtml = isNew ? '<span class="badge badge-new">NEW</span>' : "";
+    const newBadgeHtml = isNew
+      ? `<span class="badge badge-new">NEW${seenShort ? ` ${esc(seenShort)}登録` : ""}</span>`
+      : "";
     const tagsHtml = (item.tags || [])
       .slice(0, 2)
       .map((t) => `<span class="badge badge-tag">${esc(t)}</span>`)
@@ -268,6 +290,10 @@
             .map((p) => `<div>${esc(p)}</div>`)
             .join("")}</div>`
         : "";
+
+    const seenMetaHtml = seenSlash
+      ? `<span class="card-seen ${isNew ? "is-new-seen" : ""}">登録日：${esc(seenSlash)}</span>`
+      : "";
 
     return `
       <article class="perf-card ${isNew ? "is-new" : ""}" data-id="${esc(item.id)}">
@@ -293,7 +319,10 @@
             ${item.time ? `<span>🕒 ${esc(item.time)}</span>` : ""}
           </div>
           ${programsHtml}
-          <div class="card-source">情報元：${esc(item.source)}</div>
+          <div class="card-source">
+            <span>情報元：${esc(item.source)}</span>
+            ${seenMetaHtml}
+          </div>
         </div>
       </article>
     `;
@@ -401,7 +430,10 @@
         : "公式サイトをご確認ください";
 
     const isNew = isNewPerformance(item);
-    const newBadgeHtml = isNew ? '<span class="badge badge-new">NEW</span>' : "";
+    const seenShort = formatSeenShort(item.firstSeen);
+    const newBadgeHtml = isNew
+      ? `<span class="badge badge-new">NEW${seenShort ? ` ${esc(seenShort)}登録` : ""}</span>`
+      : "";
     const tagsHtml =
       isNew || (item.tags && item.tags.length > 0)
         ? `<div class="card-badges modal-tags-wrap">${newBadgeHtml}${(item.tags || [])
@@ -419,7 +451,7 @@
         <tr><th>演目</th><td>${programsHtml}</td></tr>
         ${item.price ? `<tr><th>料金</th><td>${esc(item.price)}</td></tr>` : ""}
         <tr><th>情報元</th><td>${esc(item.source)}</td></tr>
-        ${item.firstSeen ? `<tr><th>掲載日</th><td>${esc(item.firstSeen)}${isNew ? "（新着）" : ""}</td></tr>` : ""}
+        ${item.firstSeen ? `<tr><th>登録日</th><td>${esc(formatSeenJa(item.firstSeen))}${isNew ? "（新着）" : ""}</td></tr>` : ""}
       </table>
       ${item.summary ? `<p class="detail-summary">${esc(item.summary)}</p>` : ""}
     `;
