@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月03日 01:33",
+  "updatedAt": "2026年12月04日 05:50",
   "totalCount": 113,
   "kansaiCount": 73,
   "newCount": 1,
@@ -61,32 +61,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "e7a2973d5311",
-      "title": "野村万作・萬斎・裕基 狂言三代の夕べ",
-      "date": "2026-12-03",
-      "dateLabel": "2026年12月3日(木)",
-      "time": "18:30（開場17:45）",
-      "venue": "文京シビックホール 大ホール",
-      "prefecture": "その他",
-      "region": "全国",
-      "programs": [
-        "解説野村萬斎",
-        "狂言「奈須与市語」野村裕基",
-        "狂言「川上」野村万作",
-        "狂言「木六駄」野村萬斎"
-      ],
-      "price": "",
-      "tags": [
-        "初心者オススメ",
-        "解説・事前講座あり"
-      ],
-      "summary": "解説野村萬斎 / 狂言「奈須与市語」野村裕基 / 狂言「川上」野村万作 / 狂言「木六駄」野村萬斎",
-      "url": "https://nohgoyomi.com/performances/%e9%87%8e%e6%9d%91%e4%b8%87%e4%bd%9c%e3%83%bb%e8%90%ac%e6%96%8e%e3%83%bb%e8%a3%95%e5%9f%ba-%e7%8b%82%e8%a8%80%e4%b8%89%e4%bb%a3%e3%81%ae%e5%a4%95%e3%81%b9/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/1-2.jpg",
-      "firstSeen": ""
-    },
     {
       "id": "0b429dae6aa9",
       "title": "野村萬斎 狂言公演",
@@ -1973,6 +1947,33 @@
       "source": "能暦",
       "image": "https://nohgoyomi.com/wp-content/uploads/2026/11/R0901_omo.jpg",
       "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "d44c49c6392b",
+      "title": "国立能楽堂 1月普及公演 鎌腹・朝長",
+      "date": "2027-01-09",
+      "dateLabel": "2027年1月9日(土)",
+      "time": "13:00（開場12:00）",
+      "venue": "国立能楽堂",
+      "prefecture": "東京",
+      "region": "全国",
+      "programs": [
+        "解説・能楽あんない「若武者朝長を悼む」佐伯真一",
+        "狂言「鎌腹」野口隆行",
+        "能「朝長」浅見重好"
+      ],
+      "price": "",
+      "tags": [
+        "初心者オススメ",
+        "多国語対応あり",
+        "解説・事前講座あり",
+        "学生割引あり"
+      ],
+      "summary": "解説・能楽あんない「若武者朝長を悼む」佐伯真一 / 狂言「鎌腹」野口隆行 / 能「朝長」浅見重好",
+      "url": "https://nohgoyomi.com/performances/%e5%9b%bd%e7%ab%8b%e8%83%bd%e6%a5%bd%e5%a0%82%e3%80%801%e6%9c%88%e6%99%ae%e5%8f%8a%e5%85%ac%e6%bc%94/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/11/R0901_omo.jpg",
+      "firstSeen": "2026-12-04"
     },
     {
       "id": "5fc8ed88491c",
