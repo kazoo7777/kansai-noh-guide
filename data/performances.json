@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026年12月04日 05:50",
-  "totalCount": 113,
-  "kansaiCount": 73,
-  "newCount": 1,
+  "updatedAt": "2026年12月04日 19:30",
+  "totalCount": 115,
+  "kansaiCount": 74,
+  "newCount": 2,
   "sources": [
     {
       "name": "大槻能楽堂",
@@ -11,7 +11,7 @@
     },
     {
       "name": "山本能楽堂",
-      "count": 2,
+      "count": 3,
       "status": "ok"
     },
     {
@@ -56,7 +56,7 @@
     },
     {
       "name": "能暦",
-      "count": 49,
+      "count": 50,
       "status": "ok"
     }
   ],
@@ -1597,6 +1597,28 @@
       "firstSeen": ""
     },
     {
+      "id": "b662d70f5d8e",
+      "title": "子どもも大人も楽しめる 能「土蜘蛛」",
+      "date": "2026-12-26",
+      "dateLabel": "2026年12月26日(土)",
+      "time": "13:00〜14:30",
+      "venue": "山本能楽堂",
+      "prefecture": "大阪",
+      "region": "関西",
+      "programs": [],
+      "price": "",
+      "tags": [
+        "山本能楽堂主催",
+        "能",
+        "狂言"
+      ],
+      "summary": "日時：2026-12-26 13:00〜14:30 / 料金：入場無料 ※要予約 ※未就学児のご入場はご遠慮いただいております。",
+      "url": "https://www.noh-theater.com/scheduledetails.php?id=574",
+      "source": "山本能楽堂",
+      "image": "https://www.noh-theater.com/pamphlets/toyonaka_tsuchigumo_omote_20261226.jpg",
+      "firstSeen": "2026-12-04"
+    },
+    {
       "id": "2ca84c8f8d9b",
       "title": "令和8年度 大阪能楽養成会研究発表会 第3回",
       "date": "2026-12-26",
@@ -1947,6 +1969,32 @@
       "source": "能暦",
       "image": "https://nohgoyomi.com/wp-content/uploads/2026/11/R0901_omo.jpg",
       "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "7c3b53652424",
+      "title": "セルリアンタワー能楽堂狂言の会 茂山狂言会 いつの世も夫婦円満!?",
+      "date": "2027-01-09",
+      "dateLabel": "2027年1月9日(土)",
+      "time": "",
+      "venue": "セルリアンタワー能楽堂",
+      "prefecture": "東京",
+      "region": "全国",
+      "programs": [
+        "解説茂山千五郎",
+        "狂言「延命袋」茂山あきら",
+        "狂言「鎌腹」茂山宗彦",
+        "狂言「鈍太郎」茂山千五郎"
+      ],
+      "price": "",
+      "tags": [
+        "初心者オススメ",
+        "解説・事前講座あり"
+      ],
+      "summary": "解説茂山千五郎 / 狂言「延命袋」茂山あきら / 狂言「鎌腹」茂山宗彦 / 狂言「鈍太郎」茂山千五郎",
+      "url": "https://nohgoyomi.com/performances/%e3%82%bb%e3%83%ab%e3%83%aa%e3%82%a2%e3%83%b3%e3%82%bf%e3%83%af%e3%83%bc%e8%83%bd%e6%a5%bd%e5%a0%82%e7%8b%82%e8%a8%80%e3%81%ae%e4%bc%9a%e3%80%80%e8%8c%82%e5%b1%b1%e7%8b%82%e8%a8%80%e4%bc%9a%e3%80%80/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/11/3a31f1ecfe14816f076b953fec4c3391.jpg",
+      "firstSeen": "2026-12-04"
     },
     {
       "id": "d44c49c6392b",
