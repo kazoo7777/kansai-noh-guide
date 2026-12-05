@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026年12月04日 19:30",
+  "updatedAt": "2026年12月05日 11:44",
   "totalCount": 115,
   "kansaiCount": 74,
-  "newCount": 2,
+  "newCount": 3,
   "sources": [
     {
       "name": "大槻能楽堂",
@@ -21,7 +21,7 @@
     },
     {
       "name": "京都観世会館",
-      "count": 23,
+      "count": 22,
       "status": "ok"
     },
     {
@@ -61,86 +61,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "0b429dae6aa9",
-      "title": "野村萬斎 狂言公演",
-      "date": "2026-12-04",
-      "dateLabel": "2026年12月4日(金)",
-      "time": "14:00（開場13:30）",
-      "venue": "会場未定",
-      "prefecture": "その他",
-      "region": "全国",
-      "programs": [
-        "解説 飯田豪",
-        "狂言「蚊相撲」内藤連",
-        "狂言「二人袴」野村萬斎"
-      ],
-      "price": "",
-      "tags": [
-        "初心者オススメ"
-      ],
-      "summary": "解説 飯田豪 / 狂言「蚊相撲」内藤連 / 狂言「二人袴」野村萬斎",
-      "url": "https://nohgoyomi.com/performances/%e9%87%8e%e6%9d%91%e8%90%ac%e6%96%8e%e3%80%80%e7%8b%82%e8%a8%80%e5%85%ac%e6%bc%94/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/1-3.jpg",
-      "firstSeen": ""
-    },
-    {
-      "id": "27f8fbe1e986",
-      "title": "第六回 ゆとりのかい",
-      "date": "2026-12-04",
-      "dateLabel": "2026年12月4日(金)",
-      "time": "18:30 （開場18:00）",
-      "venue": "セルリアンタワー能楽堂",
-      "prefecture": "東京",
-      "region": "全国",
-      "programs": [
-        "オープニングトーク",
-        "第一部 仕舞「清経五流舞比べ」",
-        "クロストーク",
-        "第二部 修羅物五番立",
-        "クロージングトーク"
-      ],
-      "price": "",
-      "tags": [
-        "初心者オススメ",
-        "自由席あり",
-        "解説・事前講座あり"
-      ],
-      "summary": "オープニングトーク / 第一部 仕舞「清経五流舞比べ」 / クロストーク / 第二部 修羅物五番立 / クロージングトーク",
-      "url": "https://nohgoyomi.com/performances/%e7%ac%ac%e5%85%ad%e5%9b%9e%e3%80%80%e3%82%86%e3%81%a8%e3%82%8a%e3%81%ae%e3%81%8b%e3%81%84/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/1-pdf.jpg",
-      "firstSeen": ""
-    },
-    {
-      "id": "8fb72cd6aa8a",
-      "title": "第284回 市民狂言会",
-      "date": "2026-12-04",
-      "dateLabel": "2026年12月4日(金)",
-      "time": "19:00（開場18:30）",
-      "venue": "京都観世会館",
-      "prefecture": "京都",
-      "region": "関西",
-      "programs": [
-        "解説 茂山茂",
-        "狂言「空腕」茂山千五郎",
-        "小舞「福の神」茂山宗彦",
-        "小舞「祐善」茂山忠三郎",
-        "狂言「延命袋」茂山七五三"
-      ],
-      "price": "",
-      "tags": [
-        "初心者オススメ",
-        "解説・事前講座あり",
-        "学生割引あり"
-      ],
-      "summary": "解説 茂山茂 / 狂言「空腕」茂山千五郎 / 小舞「福の神」茂山宗彦 / 小舞「祐善」茂山忠三郎 / 狂言「延命袋」茂山七五三",
-      "url": "https://nohgoyomi.com/performances/%e7%ac%ac284%e5%9b%9e%e3%80%80%e5%b8%82%e6%b0%91%e7%8b%82%e8%a8%80%e4%bc%9a/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/1-4-768x1096.jpg",
-      "firstSeen": ""
-    },
     {
       "id": "fa2d17175449",
       "title": "第十回文の会",
@@ -2091,6 +2011,61 @@
       "firstSeen": ""
     },
     {
+      "id": "3118a839bfd0",
+      "title": "京都観世会一月例会",
+      "date": "2027-01-10",
+      "dateLabel": "2027年1月10日(日)",
+      "time": "11:00（開場10:00）",
+      "venue": "京都観世会館",
+      "prefecture": "京都",
+      "region": "関西",
+      "programs": [
+        "能「翁」片山九郎右衛門",
+        "能「嵐山白頭」古橋正邦",
+        "狂言「昆布柿」茂山千五郎",
+        "能「二人静立出之一声」観世清和 観世三郎太",
+        "仕舞「屋島」大江信行",
+        "仕舞「草子洗小町」杉浦豊彦",
+        "仕舞「鞍馬天狗」浦田保親",
+        "能「岩船」谷弘之助"
+      ],
+      "price": "",
+      "tags": [
+        "自由席あり",
+        "学生割引あり"
+      ],
+      "summary": "能「翁」片山九郎右衛門 / 能「嵐山白頭」古橋正邦 / 狂言「昆布柿」茂山千五郎 / 能「二人静立出之一声」観世清和 観世三郎太 / 仕舞「屋島」大江信行 / 仕舞「草子洗小町」杉浦豊彦 / 仕舞「鞍馬天狗」浦田保親 / 能「岩船」谷弘之助",
+      "url": "https://nohgoyomi.com/performances/%e4%ba%ac%e9%83%bd%e8%a6%b3%e4%b8%96%e4%bc%9a%e4%b8%80%e6%9c%88%e4%be%8b%e4%bc%9a/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/11/omote_l-1.jpg",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "277e5e88e577",
+      "title": "観世九皐会1月定例会【第1部】",
+      "date": "2027-01-10",
+      "dateLabel": "2027年1月10日(日)",
+      "time": "12:30（開場12:00）",
+      "venue": "矢来能楽堂",
+      "prefecture": "東京",
+      "region": "全国",
+      "programs": [
+        "「翁」観世喜正",
+        "連吟「老松」中森貫太 ほか",
+        "狂言「宝の槌」山本凜太郎"
+      ],
+      "price": "",
+      "tags": [
+        "初心者オススメ",
+        "学生割引あり"
+      ],
+      "summary": "「翁」観世喜正 / 連吟「老松」中森貫太 ほか / 狂言「宝の槌」山本凜太郎",
+      "url": "https://nohgoyomi.com/performances/%e8%a6%b3%e4%b8%96%e4%b9%9d%e7%9a%90%e4%bc%9a1%e6%9c%88%e5%ae%9a%e4%be%8b%e4%bc%9a%e3%80%90%e7%ac%ac1%e9%83%a8%e3%80%91/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/11/bd9ce8eb7d9dffe678ab9df6baa86d0e.jpg",
+      "firstSeen": "2026-12-05"
+    },
+    {
       "id": "72b97ef0b757",
       "title": "1月のたにまち能 能公演 於 山本能楽堂 大阪",
       "date": "2027-01-10",
@@ -2111,6 +2086,34 @@
       "source": "山本能楽堂",
       "image": "https://www.noh-theater.com/pamphlets/tanimachinoh_Jan_omot_20270110.jpg",
       "firstSeen": ""
+    },
+    {
+      "id": "62aabc8c1eed",
+      "title": "喜多流1月自主公演",
+      "date": "2027-01-10",
+      "dateLabel": "2027年1月10日(日)",
+      "time": "13:00（開場12:00）",
+      "venue": "喜多能楽堂",
+      "prefecture": "東京",
+      "region": "全国",
+      "programs": [
+        "事前解説谷友矩",
+        "能「羽衣」塩津哲生",
+        "狂言「犬山伏」三宅近成",
+        "独吟「老松」高林白牛口二",
+        "能「春日龍神」佐藤陽"
+      ],
+      "price": "",
+      "tags": [
+        "初心者オススメ",
+        "解説・事前講座あり",
+        "学生割引あり"
+      ],
+      "summary": "事前解説谷友矩 / 能「羽衣」塩津哲生 / 狂言「犬山伏」三宅近成 / 独吟「老松」高林白牛口二 / 能「春日龍神」佐藤陽",
+      "url": "https://nohgoyomi.com/performances/%e5%96%9c%e5%a4%9a%e6%b5%811%e6%9c%88%e8%87%aa%e4%b8%bb%e5%85%ac%e6%bc%94/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/11/20261123113954_1.jpg",
+      "firstSeen": "2026-12-05"
     },
     {
       "id": "0c0525a8701f",
