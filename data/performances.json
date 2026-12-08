@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026年12月07日 11:13",
-  "totalCount": 109,
-  "kansaiCount": 67,
-  "newCount": 6,
+  "updatedAt": "2026年12月08日 15:58",
+  "totalCount": 111,
+  "kansaiCount": 69,
+  "newCount": 4,
   "sources": [
     {
       "name": "大槻能楽堂",
@@ -11,7 +11,7 @@
     },
     {
       "name": "山本能楽堂",
-      "count": 2,
+      "count": 4,
       "status": "ok"
     },
     {
@@ -61,33 +61,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "8b337d2970ba",
-      "title": "第十一回 滝川一益公を偲ぶ 長昌寺能",
-      "date": "2026-12-07",
-      "dateLabel": "2026年12月7日(月)",
-      "time": "18:00（開場17:00）",
-      "venue": "会場未定",
-      "prefecture": "新潟",
-      "region": "全国",
-      "programs": [
-        "スペシャルトークライブ",
-        "仕舞「玉鬘」藤波重彦",
-        "新作謡「下天の夢」下平克宏",
-        "狂言「佐渡狐」野村萬斎",
-        "能「善界」下平克宏"
-      ],
-      "price": "",
-      "tags": [
-        "初心者オススメ",
-        "解説・事前講座あり"
-      ],
-      "summary": "スペシャルトークライブ / 仕舞「玉鬘」藤波重彦 / 新作謡「下天の夢」下平克宏 / 狂言「佐渡狐」野村萬斎 / 能「善界」下平克宏",
-      "url": "https://nohgoyomi.com/performances/%e7%ac%ac%e5%8d%81%e4%b8%80%e5%9b%9e%e3%80%80%e6%bb%9d%e5%b7%9d%e4%b8%80%e7%9b%8a%e5%85%ac%e3%82%92%e5%81%b2%e3%81%b6%e3%80%80%e9%95%b7%e6%98%8c%e5%af%ba%e8%83%bd/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/1-11-768x1086.jpg",
-      "firstSeen": ""
-    },
     {
       "id": "ea771dd9d3d2",
       "title": "東京能楽囃子科協議会 十二月",
@@ -1137,8 +1110,8 @@
       "firstSeen": ""
     },
     {
-      "id": "b662d70f5d8e",
-      "title": "子どもも大人も楽しめる 能「土蜘蛛」",
+      "id": "53c79567b3e7",
+      "title": "子どもも大人も楽しめる 無料公演 能「土蜘蛛」 会場 豊中市立文化芸術センター 中ホール（アクア文化ホール）",
       "date": "2026-12-26",
       "dateLabel": "2026年12月26日(土)",
       "time": "13:00〜14:30",
@@ -1156,7 +1129,7 @@
       "url": "https://www.noh-theater.com/scheduledetails.php?id=574",
       "source": "山本能楽堂",
       "image": "https://www.noh-theater.com/pamphlets/toyonaka_tsuchigumo_omote_20261226.jpg",
-      "firstSeen": "2026-12-04"
+      "firstSeen": "2026-12-08"
     },
     {
       "id": "2ca84c8f8d9b",
@@ -1323,6 +1296,26 @@
       "source": "大槻能楽堂",
       "image": "",
       "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "cf758bd97b50",
+      "title": "100周年記念 初心者のための上方伝統芸能ナイト 大晦日スペシャル 「能」「文楽」「講談」「落語」（日・英解説 英語字幕付き）於 山本能楽堂 大阪",
+      "date": "2026-12-31",
+      "dateLabel": "2026年12月31日(木)",
+      "time": "18:00〜20:30",
+      "venue": "山本能楽堂",
+      "prefecture": "大阪",
+      "region": "関西",
+      "programs": [],
+      "price": "",
+      "tags": [
+        "初心者向け"
+      ],
+      "summary": "料金：一般：7,000円 学生：3,500円 （全席自由席） ※要予約 ※未就学児のご入場はご遠慮いただいております / 主催：公益財団法人 山本能楽堂",
+      "url": "https://www.noh-theater.com/scheduledetails.php?id=576",
+      "source": "山本能楽堂",
+      "image": "https://www.noh-theater.com/assets/img/ph.jpg",
+      "firstSeen": "2026-12-08"
     },
     {
       "id": "9db93c570e70",
@@ -1837,6 +1830,28 @@
       "firstSeen": ""
     },
     {
+      "id": "98378b926519",
+      "title": "新春上方伝統芸能まつり 大阪 於山本能楽堂",
+      "date": "2027-01-11",
+      "dateLabel": "2027年1月11日(月)",
+      "time": "11:00〜17:10",
+      "venue": "山本能楽堂",
+      "prefecture": "大阪",
+      "region": "関西",
+      "programs": [],
+      "price": "",
+      "tags": [
+        "その他古典芸能",
+        "インバウンド向け",
+        "山本能楽堂主催"
+      ],
+      "summary": "日時：2027-01-11 11:00〜17:10 / 料金：無料 ※要予約 ※未就学児のご入場はご遠慮いただいております。",
+      "url": "https://www.noh-theater.com/scheduledetails.php?id=575",
+      "source": "山本能楽堂",
+      "image": "https://www.noh-theater.com/pamphlets/kamigatamatsuri.jpg",
+      "firstSeen": "2026-12-08"
+    },
+    {
       "id": "5a291fc33517",
       "title": "新春わかくさ能",
       "date": "2027-01-11",
@@ -2186,6 +2201,33 @@
       "source": "朝陽会館",
       "image": "https://choyokaikan.com/wp-content/uploads/2026/11/20261129_nohxbar_choyo-80x70.png",
       "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "bac822558981",
+      "title": "円満井会定例能",
+      "date": "2027-01-23",
+      "dateLabel": "2027年1月23日(土)",
+      "time": "12:30（開場11:30）",
+      "venue": "矢来能楽堂",
+      "prefecture": "東京",
+      "region": "全国",
+      "programs": [
+        "素謡「翁」金春憲和",
+        "能「兼平」中村昌弘",
+        "仕舞「鶴亀」森瑞枝",
+        "仕舞「東北クセ」林美佐",
+        "仕舞「笠ノ段」岩松由実",
+        "能「葵上」安達裕香"
+      ],
+      "price": "",
+      "tags": [
+        "学生割引あり"
+      ],
+      "summary": "素謡「翁」金春憲和 / 能「兼平」中村昌弘 / 仕舞「鶴亀」森瑞枝 / 仕舞「東北クセ」林美佐 / 仕舞「笠ノ段」岩松由実 / 能「葵上」安達裕香",
+      "url": "https://nohgoyomi.com/performances/%e5%86%86%e6%ba%80%e4%ba%95%e4%bc%9a%e5%ae%9a%e4%be%8b%e8%83%bd/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/11/enmai0123.jpg",
+      "firstSeen": "2026-12-08"
     },
     {
       "id": "de8846605b28",
