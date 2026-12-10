@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026年12月09日 14:16",
-  "totalCount": 111,
-  "kansaiCount": 69,
-  "newCount": 0,
+  "updatedAt": "2026年12月10日 18:10",
+  "totalCount": 113,
+  "kansaiCount": 71,
+  "newCount": 6,
   "sources": [
     {
       "name": "大槻能楽堂",
-      "count": 22,
+      "count": 23,
       "status": "ok"
     },
     {
       "name": "山本能楽堂",
-      "count": 4,
+      "count": 5,
       "status": "ok"
     },
     {
@@ -61,86 +61,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "ea771dd9d3d2",
-      "title": "東京能楽囃子科協議会 十二月",
-      "date": "2026-12-09",
-      "dateLabel": "2026年12月9日(水)",
-      "time": "13:30",
-      "venue": "国立能楽堂",
-      "prefecture": "東京",
-      "region": "全国",
-      "programs": [
-        "舞囃子「芦刈」井上貴覚",
-        "舞囃子「昭君」本田布由樹",
-        "舞囃子「乱」金剛龍謹",
-        "一調「鳥追舟」坂口貴信",
-        "狂言「石神」山本則重",
-        "能「巻絹」中村昌弘"
-      ],
-      "price": "",
-      "tags": [
-        "学生割引あり"
-      ],
-      "summary": "舞囃子「芦刈」井上貴覚 / 舞囃子「昭君」本田布由樹 / 舞囃子「乱」金剛龍謹 / 一調「鳥追舟」坂口貴信 / 狂言「石神」山本則重 / 能「巻絹」中村昌弘",
-      "url": "https://nohgoyomi.com/performances/%e6%9d%b1%e4%ba%ac%e8%83%bd%e6%a5%bd%e5%9b%83%e5%ad%90%e7%a7%91%e5%8d%94%e8%ad%b0%e4%bc%9a%e3%80%8012%e6%9c%88/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/06/5fafb3c7b4f831dfcc91bf41f00498f9_flyer_image.jpeg",
-      "firstSeen": ""
-    },
-    {
-      "id": "b9c7494c5617",
-      "title": "高知県立美術館 能楽公演2026 土佐の「こじゃんと」能楽プロジェクト 能楽公演2026",
-      "date": "2026-12-09",
-      "dateLabel": "2026年12月9日(水)",
-      "time": "18:15 開演 ( 17:45 開場 )",
-      "venue": "高知県立美術館 能楽堂・中庭石舞台",
-      "prefecture": "高知",
-      "region": "全国",
-      "programs": [
-        "オープニングパフォーマンス 能「猩々」観世喜正",
-        "解説 中村健史（神戸学院大学人文学部准教授）",
-        "一管「下り端」森田勝瀧",
-        "狂言「濯ぎ川」茂山逸平",
-        "能「綾鼓」粟谷明生"
-      ],
-      "price": "",
-      "tags": [
-        "解説・事前講座あり",
-        "学生割引あり"
-      ],
-      "summary": "オープニングパフォーマンス 能「猩々」観世喜正 / 解説 中村健史（神戸学院大学人文学部准教授） / 一管「下り端」森田勝瀧 / 狂言「濯ぎ川」茂山逸平 / 能「綾鼓」粟谷明生",
-      "url": "https://nohgoyomi.com/performances/%e9%ab%98%e7%9f%a5%e7%9c%8c%e7%ab%8b%e7%be%8e%e8%a1%93%e9%a4%a8-%e8%83%bd%e6%a5%bd%e5%85%ac%e6%bc%942026%e3%80%80%e5%9c%9f%e4%bd%90%e3%81%ae%e3%80%8c%e3%81%93%e3%81%98%e3%82%83%e3%82%93%e3%81%a8-2/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/1-1.jpg",
-      "firstSeen": ""
-    },
-    {
-      "id": "61ca6e7b4cca",
-      "title": "みよし能",
-      "date": "2026-12-09",
-      "dateLabel": "2026年12月9日(水)",
-      "time": "19:00（開場18:30）",
-      "venue": "会場未定",
-      "prefecture": "その他",
-      "region": "全国",
-      "programs": [
-        "見どころ解説 小島英明",
-        "狂言「清水」野村萬斎",
-        "能「土蜘蛛」小島英明"
-      ],
-      "price": "",
-      "tags": [
-        "初心者オススメ",
-        "解説・事前講座あり",
-        "学生割引あり"
-      ],
-      "summary": "見どころ解説 小島英明 / 狂言「清水」野村萬斎 / 能「土蜘蛛」小島英明",
-      "url": "https://nohgoyomi.com/performances/%e3%81%bf%e3%82%88%e3%81%97%e8%83%bd/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/1-12.jpg",
-      "firstSeen": ""
-    },
     {
       "id": "f7cb27cb563e",
       "title": "野村萬斎狂言会 山梨公演",
@@ -1309,12 +1229,15 @@
       "programs": [],
       "price": "",
       "tags": [
+        "その他古典芸能",
+        "インバウンド向け",
+        "山本能楽堂主催",
         "初心者向け"
       ],
-      "summary": "料金：一般：7,000円 学生：3,500円 （全席自由席） ※要予約 ※未就学児のご入場はご遠慮いただいております / 主催：公益財団法人 山本能楽堂",
+      "summary": "日時：2026-12-31 18:00〜20:30 / 料金：一般：7,000円 学生：3,500円 （全席自由席） ※要予約 ※未就学児のご入場はご遠慮いただいております",
       "url": "https://www.noh-theater.com/scheduledetails.php?id=576",
       "source": "山本能楽堂",
-      "image": "https://www.noh-theater.com/assets/img/ph.jpg",
+      "image": "https://www.noh-theater.com/pamphlets/GeinouNightDec31_omote03_20261231.jpg",
       "firstSeen": "2026-12-08"
     },
     {
@@ -1830,8 +1753,8 @@
       "firstSeen": ""
     },
     {
-      "id": "98378b926519",
-      "title": "新春上方伝統芸能まつり 大阪 於山本能楽堂",
+      "id": "85c115ca4e0d",
+      "title": "中央区民デー 上方伝統芸能まつり 大阪 於山本能楽堂",
       "date": "2027-01-11",
       "dateLabel": "2027年1月11日(月)",
       "time": "11:00〜17:10",
@@ -1848,8 +1771,8 @@
       "summary": "日時：2027-01-11 11:00〜17:10 / 料金：無料 ※要予約 ※未就学児のご入場はご遠慮いただいております。",
       "url": "https://www.noh-theater.com/scheduledetails.php?id=575",
       "source": "山本能楽堂",
-      "image": "https://www.noh-theater.com/pamphlets/kamigatamatsuri.jpg",
-      "firstSeen": "2026-12-08"
+      "image": "https://www.noh-theater.com/pamphlets/kumin_geino_omote_20270111.jpg",
+      "firstSeen": "2026-12-10"
     },
     {
       "id": "5a291fc33517",
@@ -2255,6 +2178,84 @@
       "firstSeen": ""
     },
     {
+      "id": "f8c7a697e2ce",
+      "title": "国立能楽堂 1月特別公演 禅師曽我・魚説法・三輪",
+      "date": "2027-01-23",
+      "dateLabel": "2027年1月23日(土)",
+      "time": "13:00（開場12:00）",
+      "venue": "国立能楽堂",
+      "prefecture": "東京",
+      "region": "全国",
+      "programs": [
+        "能「禅師曽我」小倉健太郎",
+        "狂言「魚説法」野村萬",
+        "能「三輪神道」金剛永謹"
+      ],
+      "price": "",
+      "tags": [
+        "プレミアムな公演",
+        "初心者オススメ",
+        "多国語対応あり",
+        "学生割引あり"
+      ],
+      "summary": "能「禅師曽我」小倉健太郎 / 狂言「魚説法」野村萬 / 能「三輪神道」金剛永謹",
+      "url": "https://nohgoyomi.com/performances/%e5%9b%bd%e7%ab%8b%e8%83%bd%e6%a5%bd%e5%a0%82%e3%80%801%e6%9c%88%e6%99%ae%e5%8f%8a%e5%85%ac%e6%bc%94-2/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/11/R0901_omo.jpg",
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "5534111b067a",
+      "title": "横浜能楽堂特別普及公演 「横浜狂言堂」200回記念公演 【第１日】",
+      "date": "2027-01-23",
+      "dateLabel": "2027年1月23日(土)",
+      "time": "14:00（開場13:00）",
+      "venue": "横浜能楽堂",
+      "prefecture": "神奈川",
+      "region": "全国",
+      "programs": [
+        "狂言「水汲」野村万作",
+        "狂言「六地蔵」茂山千五郎"
+      ],
+      "price": "",
+      "tags": [
+        "初心者オススメ"
+      ],
+      "summary": "狂言「水汲」野村万作 / 狂言「六地蔵」茂山千五郎",
+      "url": "https://nohgoyomi.com/performances/%e6%a8%aa%e6%b5%9c%e8%83%bd%e6%a5%bd%e5%a0%82%e7%89%b9%e5%88%a5%e6%99%ae%e5%8f%8a%e5%85%ac%e6%bc%94%e3%80%80%e3%80%8c%e6%a8%aa%e6%b5%9c%e7%8b%82%e8%a8%80%e5%a0%82%e3%80%8d200%e5%9b%9e%e8%a8%98/",
+      "source": "能暦",
+      "image": "",
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "1931106dc356",
+      "title": "第39回檀の会",
+      "date": "2027-01-23",
+      "dateLabel": "2027年1月23日(土)",
+      "time": "14:00（開場13:20）",
+      "venue": "観世能楽堂",
+      "prefecture": "東京",
+      "region": "全国",
+      "programs": [
+        "お話葛西聖司",
+        "能「朝長」松木千俊",
+        "狂言「梟山伏」高澤祐介",
+        "お話葛西聖司",
+        "能「岩船」松木崇俊"
+      ],
+      "price": "",
+      "tags": [
+        "初心者オススメ",
+        "解説・事前講座あり",
+        "学生割引あり"
+      ],
+      "summary": "お話葛西聖司 / 能「朝長」松木千俊 / 狂言「梟山伏」高澤祐介 / お話葛西聖司 / 能「岩船」松木崇俊",
+      "url": "https://nohgoyomi.com/performances/%e7%ac%ac39%e5%9b%9e%e6%aa%80%e3%81%ae%e4%bc%9a/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/11/202610161047248962.jpg",
+      "firstSeen": "2026-12-10"
+    },
+    {
       "id": "ba35c704bdfe",
       "title": "Candlelight by Fever",
       "date": "2027-01-23",
@@ -2482,6 +2483,35 @@
       "firstSeen": "2026-11-30"
     },
     {
+      "id": "e6fc66adb52f",
+      "title": "TTR能プロジェクト",
+      "date": "2027-02-13",
+      "dateLabel": "2027年2月13日(土)",
+      "time": "14:00",
+      "venue": "大槻能楽堂",
+      "prefecture": "大阪",
+      "region": "関西",
+      "programs": [
+        "解説 村上 湛",
+        "能「海士 二段返応答懐中之舞」 片山九郎右衛門",
+        "ーーーーーーーーーー",
+        "『「海士」が120％面白くなるTTR講座』",
+        "日時：2027年2月13日（土）11時～12時",
+        "会場：大槻能楽堂",
+        "出演：林本大、TTR",
+        "お申込み：お名前、お電話番号、ご予約人数を明記の上、メールまたはファックスでお申込みください。"
+      ],
+      "price": "Ｓ席9,000円 / Ａ席6,500円 / Ｂ席5,000円 / （全席指定、税込）",
+      "tags": [
+        "大槻能楽堂"
+      ],
+      "summary": "解説 村上 湛 能「海士 二段返応答懐中之舞」 片山九郎右衛門 ーーーーーーーーーー 『「海士」が120％面白くなるTTR講座』 日時：2027年2月13日（土）11時～12時 会場：大槻能楽堂 出演：林本大、TTR お申込み：お名前、お電話番号、ご予約人数を明記の上、メールまたはファックスでお申込みください。 ＜メール＞mail@ttr-noh.net ＜ファックス＞06-6422-3488",
+      "url": "https://noh-kyogen.com/schedule/?cal_year=2027&cal_month=2#event-3053",
+      "source": "大槻能楽堂",
+      "image": "",
+      "firstSeen": "2026-12-10"
+    },
+    {
       "id": "1381b5a649b1",
       "title": "保親浦声会",
       "date": "2027-02-14",
@@ -2526,6 +2556,29 @@
       "source": "大槻能楽堂",
       "image": "",
       "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "45d32a421ff9",
+      "title": "初心者も楽しめる能公演 とくい能 2027年2月20日 能「弱法師」 X LED 於 山本能楽堂 大阪",
+      "date": "2027-02-20",
+      "dateLabel": "2027年2月20日(土)",
+      "time": "15:00〜17:00",
+      "venue": "山本能楽堂",
+      "prefecture": "大阪",
+      "region": "関西",
+      "programs": [],
+      "price": "",
+      "tags": [
+        "インバウンド向け",
+        "山本能楽堂主催",
+        "WS",
+        "初心者向け"
+      ],
+      "summary": "日時：2027-02-20 15:00〜17:00 / 料金：お1人様 一般6,000円 学生3,000円（全席自由席） ※要予約 ※ご予約の際に「学生」とお申し出のうえ、当日、学生証をご提示ください。 ※未就学児のご入場はご遠慮いただいております。",
+      "url": "https://www.noh-theater.com/scheduledetails.php?id=577",
+      "source": "山本能楽堂",
+      "image": "https://www.noh-theater.com/pamphlets/IMG_0006.JPG",
+      "firstSeen": "2026-12-10"
     },
     {
       "id": "2fc1eb69c8d7",
