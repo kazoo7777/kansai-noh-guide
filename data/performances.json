@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026年12月11日 19:45",
-  "totalCount": 112,
-  "kansaiCount": 71,
+  "updatedAt": "2026年12月12日 19:52",
+  "totalCount": 110,
+  "kansaiCount": 69,
   "newCount": 1,
   "sources": [
     {
       "name": "大槻能楽堂",
-      "count": 23,
+      "count": 22,
       "status": "ok"
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "name": "京都観世会館",
-      "count": 20,
+      "count": 19,
       "status": "ok"
     },
     {
@@ -61,78 +61,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "11f0c99de813",
-      "title": "能へのいざない INVITATION TO NOH",
-      "date": "2026-12-11",
-      "dateLabel": "2026年12月11日(金)",
-      "time": "",
-      "venue": "京都観世会館",
-      "prefecture": "京都",
-      "region": "関西",
-      "programs": [],
-      "price": "",
-      "tags": [
-        "観世流",
-        "有料公演"
-      ],
-      "summary": "京都観世会館での有料公演です。",
-      "url": "https://kyoto-kanze.jp/show_info/20261211show_meeting/",
-      "source": "京都観世会館",
-      "image": "",
-      "firstSeen": ""
-    },
-    {
-      "id": "f8200f698773",
-      "title": "萬斎 イン セルリアンタワー 26",
-      "date": "2026-12-11",
-      "dateLabel": "2026年12月11日(金)",
-      "time": "19:00（18:30開場）",
-      "venue": "セルリアンタワー能楽堂",
-      "prefecture": "東京",
-      "region": "全国",
-      "programs": [
-        "解説野村萬斎",
-        "狂言「成上り」飯田豪",
-        "狂言「悪太郎」野村萬斎"
-      ],
-      "price": "",
-      "tags": [
-        "初心者オススメ",
-        "学生割引あり"
-      ],
-      "summary": "解説野村萬斎 / 狂言「成上り」飯田豪 / 狂言「悪太郎」野村萬斎",
-      "url": "https://nohgoyomi.com/performances/%e8%90%ac%e6%96%8e-%e3%82%a4%e3%83%b3-%e3%82%bb%e3%83%ab%e3%83%aa%e3%82%a2%e3%83%b3%e3%82%bf%e3%83%af%e3%83%bc-26/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/1-13.jpg",
-      "firstSeen": ""
-    },
-    {
-      "id": "4d9fdecd7347",
-      "title": "Candlelight by Fever",
-      "date": "2026-12-11",
-      "dateLabel": "2026年12月11日(金)",
-      "time": "①14:45 ②17:00 ③19:15",
-      "venue": "大槻能楽堂",
-      "prefecture": "大阪",
-      "region": "関西",
-      "programs": [
-        "Candlelight® はFeverがプロデュースしている、文化へのアクセスを民主化することを目的とし、より多くの方にクラシック音楽を身近に感じていただけるようデザインされたライブコンサートシリーズです。",
-        "数千のキャンドルに照らされた個性の光る会場で、現地の才能あるミュージシャンによる演奏は、他にはない幻想的な空間を生み出します。普段あまりクラシック音楽に触れる機会のないお客様も含め、皆様が音楽の世界観に存分に浸ることのできる特別な時間をご提供します。",
-        "①Candlelight:『マイケル・ジャクソン』ベストメドレー",
-        "②Candlelight:『マイケル・ジャクソン』ベストメドレー",
-        "③Candlelight: 久石譲の音楽の世界"
-      ],
-      "price": "公式サイトをご確認ください。",
-      "tags": [
-        "大槻能楽堂"
-      ],
-      "summary": "Candlelight® はFeverがプロデュースしている、文化へのアクセスを民主化することを目的とし、より多くの方にクラシック音楽を身近に感じていただけるようデザインされたライブコンサートシリーズです。 数千のキャンドルに照らされた個性の光る会場で、現地の才能あるミュージシャンによる演奏は、他にはない幻想的な空間を生み出します。普段あまりクラシック音楽に触れる機会のないお客様も含め、皆様が音楽の世界観に存分に浸ることのできる特別な時間をご提供します。 ①Candlelight:『マイケル・ジャクソン』ベストメドレー ②Candlelight:『マイケル・ジャクソン』ベストメドレー ③Can",
-      "url": "https://noh-kyogen.com/schedule/?cal_year=2026&cal_month=12#event-2915",
-      "source": "大槻能楽堂",
-      "image": "",
-      "firstSeen": "2026-11-29"
-    },
     {
       "id": "56cdb9b9badd",
       "title": "第２回 浦田定期能",
@@ -2301,6 +2229,33 @@
       "source": "大槻能楽堂",
       "image": "",
       "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "df218cd20b79",
+      "title": "国立能楽堂 1月狂言の会 清水座頭・賽の目・枕物狂",
+      "date": "2027-01-29",
+      "dateLabel": "2027年1月29日(金)",
+      "time": "18:30（開場17:30）",
+      "venue": "国立能楽堂",
+      "prefecture": "東京",
+      "region": "全国",
+      "programs": [
+        "狂言「清水座頭」佐藤友彦",
+        "狂言「賽の目」山本則重",
+        "素囃子「早舞」",
+        "狂言「枕物狂」茂山七五三"
+      ],
+      "price": "",
+      "tags": [
+        "初心者オススメ",
+        "多国語対応あり",
+        "学生割引あり"
+      ],
+      "summary": "狂言「清水座頭」佐藤友彦 / 狂言「賽の目」山本則重 / 素囃子「早舞」 / 狂言「枕物狂」茂山七五三",
+      "url": "https://nohgoyomi.com/performances/%e5%9b%bd%e7%ab%8b%e8%83%bd%e6%a5%bd%e5%a0%82%e3%80%801%e6%9c%88%e7%8b%82%e8%a8%80%e3%81%ae%e4%bc%9a/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/11/R0901_omo.jpg",
+      "firstSeen": "2026-12-12"
     },
     {
       "id": "823faf3f041e",
