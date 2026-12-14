@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026年12月13日 17:58",
-  "totalCount": 105,
-  "kansaiCount": 63,
-  "newCount": 5,
+  "updatedAt": "2026年12月14日 18:18",
+  "totalCount": 106,
+  "kansaiCount": 66,
+  "newCount": 9,
   "sources": [
     {
       "name": "大槻能楽堂",
-      "count": 21,
+      "count": 24,
       "status": "ok"
     },
     {
@@ -21,12 +21,12 @@
     },
     {
       "name": "京都観世会館",
-      "count": 18,
+      "count": 17,
       "status": "ok"
     },
     {
       "name": "金剛能楽堂",
-      "count": 9,
+      "count": 8,
       "status": "ok"
     },
     {
@@ -41,7 +41,7 @@
     },
     {
       "name": "湊川神社 神能殿",
-      "count": 2,
+      "count": 1,
       "status": "ok"
     },
     {
@@ -61,200 +61,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "58a600eed21f",
-      "title": "第42回 みやびとひかり能乃会",
-      "date": "2026-12-13",
-      "dateLabel": "2026年12月13日(日)",
-      "time": "",
-      "venue": "京都観世会館",
-      "prefecture": "京都",
-      "region": "関西",
-      "programs": [],
-      "price": "",
-      "tags": [
-        "観世流",
-        "有料公演"
-      ],
-      "summary": "京都観世会館での有料公演です。",
-      "url": "https://kyoto-kanze.jp/show_info/20261213show_meeting/",
-      "source": "京都観世会館",
-      "image": "",
-      "firstSeen": ""
-    },
-    {
-      "id": "0621bd971609",
-      "title": "神戸観世会",
-      "date": "2026-12-13",
-      "dateLabel": "2026年12月13日(日)",
-      "time": "",
-      "venue": "湊川神社 神能殿",
-      "prefecture": "兵庫",
-      "region": "関西",
-      "programs": [],
-      "price": "",
-      "tags": [
-        "湊川神社 神能殿",
-        "能楽"
-      ],
-      "summary": "主催：神戸観世会",
-      "url": "https://www.minatogawajinja.or.jp/shinnouden/event/11642/",
-      "source": "湊川神社 神能殿",
-      "image": "https://www.minatogawajinja.or.jp/wp-content/uploads/2025/09/観世宗家　翁提供先入り-300x190.jpg",
-      "firstSeen": ""
-    },
-    {
-      "id": "0215736f2db8",
-      "title": "大声会 謡と舞の発表会",
-      "date": "2026-12-13",
-      "dateLabel": "2026年12月13日(日)",
-      "time": "10:00",
-      "venue": "大槻能楽堂",
-      "prefecture": "大阪",
-      "region": "関西",
-      "programs": [
-        "林本大社中による発表会。",
-        "能「海士」ほか素謡など。"
-      ],
-      "price": "無料",
-      "tags": [
-        "大槻能楽堂"
-      ],
-      "summary": "林本大社中による発表会。 能「海士」ほか素謡など。",
-      "url": "https://noh-kyogen.com/schedule/?cal_year=2026&cal_month=12#event-2941",
-      "source": "大槻能楽堂",
-      "image": "",
-      "firstSeen": "2026-11-29"
-    },
-    {
-      "id": "247bcd3826bd",
-      "title": "観世九皐会12月定例会【第1部】",
-      "date": "2026-12-13",
-      "dateLabel": "2026年12月13日(日)",
-      "time": "12:30（開場12:00）",
-      "venue": "矢来能楽堂",
-      "prefecture": "東京",
-      "region": "全国",
-      "programs": [
-        "解説観世喜正",
-        "仕舞「簓之段」鈴木啓吾",
-        "仕舞「松風」駒瀬直也",
-        "仕舞「融」遠藤喜久",
-        "能「葛城大和舞」坂真太郎"
-      ],
-      "price": "",
-      "tags": [
-        "初心者オススメ",
-        "解説・事前講座あり",
-        "学生割引あり"
-      ],
-      "summary": "解説観世喜正 / 仕舞「簓之段」鈴木啓吾 / 仕舞「松風」駒瀬直也 / 仕舞「融」遠藤喜久 / 能「葛城大和舞」坂真太郎",
-      "url": "https://nohgoyomi.com/performances/%e8%a6%b3%e4%b8%96%e4%b9%9d%e7%9a%90%e4%bc%9a12%e6%9c%88%e5%ae%9a%e4%be%8b%e4%bc%9a%e3%80%90%e7%ac%ac1%e9%83%a8%e3%80%91/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/d30765afa3e764319aefde10821307af.jpg",
-      "firstSeen": ""
-    },
-    {
-      "id": "4d8476920921",
-      "title": "金剛定期能",
-      "date": "2026-12-13",
-      "dateLabel": "2026年12月13日(日)",
-      "time": "13:00開演（12:00開場）",
-      "venue": "金剛能楽堂",
-      "prefecture": "京都",
-      "region": "関西",
-      "programs": [
-        "能 「俊寛」金剛龍謹",
-        "狂言「千鳥」茂山千之丞",
-        "能 「葛城 神楽」金剛永謹"
-      ],
-      "price": "前売券 5,500円 / 当日券 6,000円 / 学生券 3,000円 (30歳以下の方対象) / お申込み・お問合せ 金剛能楽堂 075-441-7222",
-      "tags": [
-        "金剛流",
-        "金剛能楽堂"
-      ],
-      "summary": "能 「俊寛」金剛龍謹 / 狂言「千鳥」茂山千之丞 / 能 「葛城 神楽」金剛永謹",
-      "url": "https://kongou-net.com/schedule/202612.html",
-      "source": "金剛能楽堂",
-      "image": "",
-      "firstSeen": ""
-    },
-    {
-      "id": "c2fe061cad2b",
-      "title": "宝生会特別公演 12月",
-      "date": "2026-12-13",
-      "dateLabel": "2026年12月13日(日)",
-      "time": "13:00（開場12:00）",
-      "venue": "宝生能楽堂",
-      "prefecture": "東京",
-      "region": "全国",
-      "programs": [
-        "能「鉢木黒頭」金井雄資",
-        "狂言「千鳥」山本泰太郎",
-        "能「葛城大和舞」大坪喜美雄",
-        "能「乱和合」渡邊隆士・田崎甫"
-      ],
-      "price": "",
-      "tags": [
-        "自由席あり",
-        "学生割引あり"
-      ],
-      "summary": "能「鉢木黒頭」金井雄資 / 狂言「千鳥」山本泰太郎 / 能「葛城大和舞」大坪喜美雄 / 能「乱和合」渡邊隆士・田崎甫",
-      "url": "https://nohgoyomi.com/performances/%e5%ae%9d%e7%94%9f%e4%bc%9a%e7%89%b9%e5%88%a5%e5%85%ac%e6%bc%94%e3%80%8012%e6%9c%88/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/11/72d67d840a0f6df4f8f281564c8b19fc.jpg",
-      "firstSeen": ""
-    },
-    {
-      "id": "656a101302e8",
-      "title": "横浜狂言堂 12月",
-      "date": "2026-12-13",
-      "dateLabel": "2026年12月13日(日)",
-      "time": "14:00（開場13:00）",
-      "venue": "横浜能楽堂",
-      "prefecture": "神奈川",
-      "region": "全国",
-      "programs": [
-        "お話善竹隆司",
-        "狂言「二人大名」大藏彌太郎",
-        "狂言「濯ぎ川」善竹隆平"
-      ],
-      "price": "",
-      "tags": [
-        "初心者オススメ",
-        "解説・事前講座あり",
-        "親子で楽しめる"
-      ],
-      "summary": "お話善竹隆司 / 狂言「二人大名」大藏彌太郎 / 狂言「濯ぎ川」善竹隆平",
-      "url": "https://nohgoyomi.com/performances/%e6%a8%aa%e6%b5%9c%e7%8b%82%e8%a8%80%e5%a0%82-3/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/08/9bc0d7ca5279995f268cf9f6974d7130_flyer_image.jpeg",
-      "firstSeen": ""
-    },
-    {
-      "id": "6cb7f8f75e1d",
-      "title": "第二十七回 香川靖嗣の會",
-      "date": "2026-12-13",
-      "dateLabel": "2026年12月13日(日)",
-      "time": "14:00（開場13:15）",
-      "venue": "喜多能楽堂",
-      "prefecture": "東京",
-      "region": "全国",
-      "programs": [
-        "狂言「悪坊」野村万之丞",
-        "能「檜垣」香川靖嗣"
-      ],
-      "price": "",
-      "tags": [
-        "自由席あり",
-        "学生割引あり"
-      ],
-      "summary": "狂言「悪坊」野村万之丞 / 能「檜垣」香川靖嗣",
-      "url": "https://nohgoyomi.com/performances/%e7%ac%ac%e4%ba%8c%e5%8d%81%e4%b8%83%e5%9b%9e-%e9%a6%99%e5%b7%9d%e9%9d%96%e5%97%a3%e3%81%ae%e6%9c%83/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/09/1-6-768x1086.jpg",
-      "firstSeen": ""
-    },
     {
       "id": "6f99d463ab96",
       "title": "ＫＹＯＴＯ de petit 能",
@@ -2156,6 +1962,62 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "0e9caebd3854",
+      "title": "春の謡会2027",
+      "date": "2027-01-30",
+      "dateLabel": "2027年1月30日(土)",
+      "time": "16:00",
+      "venue": "大槻能楽堂",
+      "prefecture": "大阪",
+      "region": "関西",
+      "programs": [
+        "【能楽】",
+        "能「二人静」",
+        "大槻文藏 ほか",
+        "【現代音楽】",
+        "かやゆー（ヤングスキニー）、さとう。、山田将司（THE BACK HORN）",
+        "【ナビゲーター】",
+        "大抜卓人(FM802)"
+      ],
+      "price": "4,000円（税込・全席指定・前売当日共） / 年齢制限：未就学児童入場不可 / 枚数制限：お一人様1公演につき、1席種4枚まで",
+      "tags": [
+        "大槻能楽堂"
+      ],
+      "summary": "【能楽】 能「二人静」 大槻文藏 ほか 【現代音楽】 かやゆー（ヤングスキニー）、さとう。、山田将司（THE BACK HORN） 【ナビゲーター】 大抜卓人(FM802)",
+      "url": "https://noh-kyogen.com/schedule/?cal_year=2027&cal_month=1#event-3056",
+      "source": "大槻能楽堂",
+      "image": "",
+      "firstSeen": "2026-12-14"
+    },
+    {
+      "id": "6a22fe2b3de4",
+      "title": "春の謡会2027",
+      "date": "2027-01-31",
+      "dateLabel": "2027年1月31日(日)",
+      "time": "16:00",
+      "venue": "大槻能楽堂",
+      "prefecture": "大阪",
+      "region": "関西",
+      "programs": [
+        "【能楽】",
+        "能「紅葉狩」",
+        "大槻裕一 ほか",
+        "【現代音楽】",
+        "吉澤嘉代子、内澤崇仁（androp）",
+        "【ナビゲーター】",
+        "深町絵里（FM802）"
+      ],
+      "price": "4,000円（税込・全席指定・前売当日共） / 年齢制限：未就学児童入場不可 / 枚数制限：お一人様1公演につき、1席種4枚まで",
+      "tags": [
+        "大槻能楽堂"
+      ],
+      "summary": "【能楽】 能「紅葉狩」 大槻裕一 ほか 【現代音楽】 吉澤嘉代子、内澤崇仁（androp） 【ナビゲーター】 深町絵里（FM802）",
+      "url": "https://noh-kyogen.com/schedule/?cal_year=2027&cal_month=1#event-3058",
+      "source": "大槻能楽堂",
+      "image": "",
+      "firstSeen": "2026-12-14"
+    },
+    {
       "id": "4ea971eee508",
       "title": "国立能楽堂 2月定例公演 千切木・百万",
       "date": "2027-02-03",
@@ -2255,6 +2117,31 @@
       "firstSeen": "2026-12-13"
     },
     {
+      "id": "5c5109857578",
+      "title": "～ 銀座ソワレ能 ～ 伶以野陽子 能の会 ​「道成寺」",
+      "date": "2027-02-06",
+      "dateLabel": "2027年2月6日(土)",
+      "time": "17:00（開場16:00）",
+      "venue": "観世能楽堂",
+      "prefecture": "東京",
+      "region": "全国",
+      "programs": [
+        "仕舞「花月キリ」梅若景英",
+        "仕舞「野宮」角当行雄",
+        "仕舞「采女キリ」梅若長左衛門",
+        "仕舞「山姥キリ」梅若紀彰",
+        "解説",
+        "能「道成寺」伶以野陽子"
+      ],
+      "price": "",
+      "tags": [],
+      "summary": "仕舞「花月キリ」梅若景英 / 仕舞「野宮」角当行雄 / 仕舞「采女キリ」梅若長左衛門 / 仕舞「山姥キリ」梅若紀彰 / 解説 / 能「道成寺」伶以野陽子",
+      "url": "https://nohgoyomi.com/performances/%ef%bd%9e-%e9%8a%80%e5%ba%a7%e3%82%bd%e3%83%af%e3%83%ac%e8%83%bd-%ef%bd%9e-%e4%bc%b6%e4%bb%a5%e9%87%8e%e9%99%bd%e5%ad%90-%e8%83%bd%e3%81%ae%e4%bc%9a/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/11/2989c2908d010760f3ba73daa6363625.jpg",
+      "firstSeen": "2026-12-14"
+    },
+    {
       "id": "276da430f39f",
       "title": "Candlelight by Fever",
       "date": "2027-02-06",
@@ -2280,6 +2167,34 @@
       "firstSeen": "2026-12-01"
     },
     {
+      "id": "c699e5d7b3d0",
+      "title": "観世会定期能 2月",
+      "date": "2027-02-07",
+      "dateLabel": "2027年2月7日(日)",
+      "time": "13:00（開場12:20）",
+      "venue": "観世能楽堂",
+      "prefecture": "東京",
+      "region": "全国",
+      "programs": [
+        "能「絵馬」津田和忠",
+        "狂言「樋の酒」野村万蔵",
+        "仕舞「嵐山」野村昌司",
+        "仕舞「東北キリ」山階彌右衛門",
+        "仕舞「蝉丸」武田尚浩",
+        "仕舞「錦木キリ」藤波重孝",
+        "能「桜川」坂口貴信"
+      ],
+      "price": "",
+      "tags": [
+        "学生割引あり"
+      ],
+      "summary": "能「絵馬」津田和忠 / 狂言「樋の酒」野村万蔵 / 仕舞「嵐山」野村昌司 / 仕舞「東北キリ」山階彌右衛門 / 仕舞「蝉丸」武田尚浩 / 仕舞「錦木キリ」藤波重孝 / 能「桜川」坂口貴信",
+      "url": "https://nohgoyomi.com/performances/%e8%a6%b3%e4%b8%96%e4%bc%9a%e5%ae%9a%e6%9c%9f%e8%83%bd%e3%80%802%e6%9c%88/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/12/202611281711269807.jpg",
+      "firstSeen": "2026-12-14"
+    },
+    {
       "id": "d4bb84763909",
       "title": "ＫＹＯＴＯ de petit 能",
       "date": "2027-02-10",
@@ -2301,6 +2216,57 @@
       "firstSeen": "2026-11-30"
     },
     {
+      "id": "6be2bc1c110f",
+      "title": "『能狂言 刀剣乱舞』妖蜘蛛編",
+      "date": "2027-02-10",
+      "dateLabel": "2027年2月10日(水)",
+      "time": "18:00",
+      "venue": "大槻能楽堂",
+      "prefecture": "大阪",
+      "region": "関西",
+      "programs": [
+        "【原案】『刀剣乱舞ONLINE』（DMM GAMES/NITRO PLUS）",
+        "【監修】野村萬斎",
+        "【作詞】大槻文藏",
+        "【作調】亀井広忠",
+        "【演出】わかぎゑふ",
+        "出演：",
+        "大槻裕一 野村裕基 福王和幸 大槻文藏 他",
+        "『能狂言 刀剣乱舞』妖蜘蛛編"
+      ],
+      "price": "Ｓ席13,000円 Ａ席12,000円 Ｂ席11,000円",
+      "tags": [
+        "大槻能楽堂"
+      ],
+      "summary": "【原案】『刀剣乱舞ONLINE』（DMM GAMES/NITRO PLUS） 【監修】野村萬斎 【作詞】大槻文藏 【作調】亀井広忠 【演出】わかぎゑふ 出演： 大槻裕一 野村裕基 福王和幸 大槻文藏 他 『能狂言 刀剣乱舞』妖蜘蛛編",
+      "url": "https://noh-kyogen.com/schedule/?cal_year=2027&cal_month=2#event-3059",
+      "source": "大槻能楽堂",
+      "image": "",
+      "firstSeen": "2026-12-14"
+    },
+    {
+      "id": "8fc1d13b906d",
+      "title": "能狂言 刀剣乱舞 妖蜘蛛編（大阪・夜）",
+      "date": "2027-02-10",
+      "dateLabel": "2027年2月10日(水)",
+      "time": "18:00（開場17:00）",
+      "venue": "大槻能楽堂",
+      "prefecture": "大阪",
+      "region": "関西",
+      "programs": [
+        "能狂言「刀剣乱舞 妖蜘蛛編」"
+      ],
+      "price": "",
+      "tags": [
+        "初心者オススメ"
+      ],
+      "summary": "能狂言「刀剣乱舞 妖蜘蛛編」",
+      "url": "https://nohgoyomi.com/performances/%e8%83%bd%e7%8b%82%e8%a8%80-%e5%88%80%e5%89%a3%e4%b9%b1%e8%88%9e%e3%80%80%e5%a6%96%e8%9c%98%e8%9b%9b%e7%b7%a8%ef%bc%88%e5%a4%a7%e9%98%aa%e3%83%bb%e5%a4%9c%ef%bc%89/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/1.png",
+      "firstSeen": "2026-12-14"
+    },
+    {
       "id": "a8a1ad8d5b23",
       "title": "第213回 考究会",
       "date": "2027-02-11",
@@ -2320,6 +2286,79 @@
       "source": "京都観世会館",
       "image": "",
       "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "1edb16adcceb",
+      "title": "能狂言 刀剣乱舞 妖蜘蛛編（大阪・昼）",
+      "date": "2027-02-11",
+      "dateLabel": "2027年2月11日(木)",
+      "time": "13:00（開場12:00）",
+      "venue": "大槻能楽堂",
+      "prefecture": "大阪",
+      "region": "関西",
+      "programs": [
+        "能狂言「刀剣乱舞 妖蜘蛛編」"
+      ],
+      "price": "",
+      "tags": [
+        "初心者オススメ"
+      ],
+      "summary": "能狂言「刀剣乱舞 妖蜘蛛編」",
+      "url": "https://nohgoyomi.com/performances/%e8%83%bd%e7%8b%82%e8%a8%80-%e5%88%80%e5%89%a3%e4%b9%b1%e8%88%9e%e3%80%80%e5%a6%96%e8%9c%98%e8%9b%9b%e7%b7%a8%ef%bc%88%e5%a4%a7%e9%98%aa%e3%83%bb%e6%98%bc%ef%bc%89/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/1.png",
+      "firstSeen": "2026-12-14"
+    },
+    {
+      "id": "0590060c121e",
+      "title": "能狂言 刀剣乱舞 妖蜘蛛編（大阪・夜）",
+      "date": "2027-02-11",
+      "dateLabel": "2027年2月11日(木)",
+      "time": "17:00（開場16:00）",
+      "venue": "大槻能楽堂",
+      "prefecture": "大阪",
+      "region": "関西",
+      "programs": [
+        "能狂言「刀剣乱舞 妖蜘蛛編」"
+      ],
+      "price": "",
+      "tags": [
+        "初心者オススメ"
+      ],
+      "summary": "能狂言「刀剣乱舞 妖蜘蛛編」",
+      "url": "https://nohgoyomi.com/performances/%e8%83%bd%e7%8b%82%e8%a8%80-%e5%88%80%e5%89%a3%e4%b9%b1%e8%88%9e%e3%80%80%e5%a6%96%e8%9c%98%e8%9b%9b%e7%b7%a8%ef%bc%88%e5%a4%a7%e9%98%aa%e3%83%bb%e5%a4%9c%ef%bc%89-2/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/1.png",
+      "firstSeen": "2026-12-14"
+    },
+    {
+      "id": "a41a72e84f3f",
+      "title": "『能狂言 刀剣乱舞』妖蜘蛛編",
+      "date": "2027-02-11",
+      "dateLabel": "2027年2月11日(木)",
+      "time": "①13:00 ②17:00",
+      "venue": "大槻能楽堂",
+      "prefecture": "大阪",
+      "region": "関西",
+      "programs": [
+        "【原案】『刀剣乱舞ONLINE』（DMM GAMES/NITRO PLUS）",
+        "【監修】野村萬斎",
+        "【作詞】大槻文藏",
+        "【作調】亀井広忠",
+        "【演出】わかぎゑふ",
+        "出演：",
+        "大槻裕一 野村裕基 福王和幸 大槻文藏 他",
+        "『能狂言 刀剣乱舞』妖蜘蛛編"
+      ],
+      "price": "Ｓ席13,000円 Ａ席12,000円 Ｂ席11,000円",
+      "tags": [
+        "大槻能楽堂"
+      ],
+      "summary": "【原案】『刀剣乱舞ONLINE』（DMM GAMES/NITRO PLUS） 【監修】野村萬斎 【作詞】大槻文藏 【作調】亀井広忠 【演出】わかぎゑふ 出演： 大槻裕一 野村裕基 福王和幸 大槻文藏 他 『能狂言 刀剣乱舞』妖蜘蛛編",
+      "url": "https://noh-kyogen.com/schedule/?cal_year=2027&cal_month=2#event-3060",
+      "source": "大槻能楽堂",
+      "image": "",
+      "firstSeen": "2026-12-14"
     },
     {
       "id": "e6fc66adb52f",
