@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026年12月22日 11:31",
-  "totalCount": 105,
-  "kansaiCount": 64,
-  "newCount": 0,
+  "updatedAt": "2026年12月23日 09:56",
+  "totalCount": 103,
+  "kansaiCount": 63,
+  "newCount": 1,
   "sources": [
     {
       "name": "大槻能楽堂",
-      "count": 22,
+      "count": 21,
       "status": "ok"
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "name": "京都観世会館",
-      "count": 14,
+      "count": 13,
       "status": "ok"
     },
     {
@@ -61,52 +61,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "0b15b47773b4",
-      "title": "ENTER NOH Day 4",
-      "date": "2026-12-22",
-      "dateLabel": "2026年12月22日(火)",
-      "time": "",
-      "venue": "京都観世会館",
-      "prefecture": "京都",
-      "region": "関西",
-      "programs": [],
-      "price": "",
-      "tags": [
-        "観世流",
-        "京都観世会自主公演"
-      ],
-      "summary": "京都観世会館での京都観世会自主公演です。",
-      "url": "http://kyoto-kanze.jp/lp/20261002show_meeting/",
-      "source": "京都観世会館",
-      "image": "",
-      "firstSeen": ""
-    },
-    {
-      "id": "15f1ba0557be",
-      "title": "Candlelight by Fever",
-      "date": "2026-12-22",
-      "dateLabel": "2026年12月22日(火)",
-      "time": "①17:00 ②19:15",
-      "venue": "大槻能楽堂",
-      "prefecture": "大阪",
-      "region": "関西",
-      "programs": [
-        "Candlelight® はFeverがプロデュースしている、文化へのアクセスを民主化することを目的とし、より多くの方にクラシック音楽を身近に感じていただけるようデザインされたライブコンサートシリーズです。",
-        "数千のキャンドルに照らされた個性の光る会場で、現地の才能あるミュージシャンによる演奏は、他にはない幻想的な空間を生み出します。普段あまりクラシック音楽に触れる機会のないお客様も含め、皆様が音楽の世界観に存分に浸ることのできる特別な時間をご提供します。",
-        "①Candlelight: クリスマス定番ソング",
-        "②Candlelight: クリスマス定番ソング"
-      ],
-      "price": "公式サイトをご確認ください。",
-      "tags": [
-        "大槻能楽堂"
-      ],
-      "summary": "Candlelight® はFeverがプロデュースしている、文化へのアクセスを民主化することを目的とし、より多くの方にクラシック音楽を身近に感じていただけるようデザインされたライブコンサートシリーズです。 数千のキャンドルに照らされた個性の光る会場で、現地の才能あるミュージシャンによる演奏は、他にはない幻想的な空間を生み出します。普段あまりクラシック音楽に触れる機会のないお客様も含め、皆様が音楽の世界観に存分に浸ることのできる特別な時間をご提供します。 ①Candlelight: クリスマス定番ソング ②Candlelight: クリスマス定番ソング",
-      "url": "https://noh-kyogen.com/schedule/?cal_year=2026&cal_month=12#event-3024",
-      "source": "大槻能楽堂",
-      "image": "",
-      "firstSeen": "2026-11-29"
-    },
     {
       "id": "680b1c44112e",
       "title": "KEISHO -継承- vol.01",
@@ -1602,6 +1556,33 @@
       "firstSeen": ""
     },
     {
+      "id": "8803edde49d2",
+      "title": "片山定期能 一月公演",
+      "date": "2027-01-30",
+      "dateLabel": "2027年1月30日(土)",
+      "time": "13:00（開場12:30）",
+      "venue": "京都観世会館",
+      "prefecture": "京都",
+      "region": "関西",
+      "programs": [
+        "能「賀茂素働」分林道治",
+        "狂言「蟹山伏」小笠原由祠",
+        "仕舞「老松」片山伸吾",
+        "仕舞「采女キリ」浦田保浩",
+        "仕舞「笹之段」片山九郎右衛門",
+        "能「羽衣」青木真由人"
+      ],
+      "price": "",
+      "tags": [
+        "学生割引あり"
+      ],
+      "summary": "能「賀茂素働」分林道治 / 狂言「蟹山伏」小笠原由祠 / 仕舞「老松」片山伸吾 / 仕舞「采女キリ」浦田保浩 / 仕舞「笹之段」片山九郎右衛門 / 能「羽衣」青木真由人",
+      "url": "https://nohgoyomi.com/performances/%e7%89%87%e5%b1%b1%e5%ae%9a%e6%9c%9f%e8%83%bd%e3%80%80%e4%b8%80%e6%9c%88%e5%85%ac%e6%bc%94/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/12/omote_l-1.jpg",
+      "firstSeen": "2026-12-23"
+    },
+    {
       "id": "3f30eed3ac55",
       "title": "むつき能",
       "date": "2027-01-30",
@@ -2439,32 +2420,6 @@
       "source": "大槻能楽堂",
       "image": "",
       "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "dc9d470700b2",
-      "title": "国立能楽堂 2月企画公演 因幡堂・大江山 ◎絵巻物と能",
-      "date": "2027-02-25",
-      "dateLabel": "2027年2月25日(木)",
-      "time": "18:30（開場17:30）",
-      "venue": "国立能楽堂",
-      "prefecture": "東京",
-      "region": "全国",
-      "programs": [
-        "狂言「因幡堂」山本則秀",
-        "能「大江山替之型」観世喜正"
-      ],
-      "price": "",
-      "tags": [
-        "編集部のイレコミ！",
-        "初心者オススメ",
-        "多国語対応あり",
-        "学生割引あり"
-      ],
-      "summary": "狂言「因幡堂」山本則秀 / 能「大江山替之型」観世喜正",
-      "url": "https://nohgoyomi.com/performances/%e5%9b%bd%e7%ab%8b%e8%83%bd%e6%a5%bd%e5%a0%82%e3%80%802%e6%9c%88%e4%bc%81%e7%94%bb%e5%85%ac%e6%bc%94/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/12/R0902_omo.jpg",
-      "firstSeen": "2026-12-21"
     },
     {
       "id": "99ebcccdae99",
