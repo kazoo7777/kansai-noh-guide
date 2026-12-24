@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026年12月23日 09:56",
-  "totalCount": 103,
+  "updatedAt": "2026年12月24日 10:03",
+  "totalCount": 104,
   "kansaiCount": 63,
-  "newCount": 1,
+  "newCount": 2,
   "sources": [
     {
       "name": "大槻能楽堂",
@@ -46,7 +46,7 @@
     },
     {
       "name": "大津市伝統芸能会館",
-      "count": 5,
+      "count": 6,
       "status": "ok"
     },
     {
@@ -61,31 +61,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "680b1c44112e",
-      "title": "KEISHO -継承- vol.01",
-      "date": "2026-12-23",
-      "dateLabel": "2026年12月23日(水)",
-      "time": "15:00 (開場 14:30)",
-      "venue": "会場未定",
-      "prefecture": "奈良",
-      "region": "関西",
-      "programs": [
-        "鼎談 観世清和 × 野村萬斎 × 松久保伽秀(薬師寺執事長)",
-        "狂言「蝸牛」野村裕基",
-        "能「清経替之型」観世三郎太"
-      ],
-      "price": "",
-      "tags": [
-        "プレミアムな公演",
-        "初心者オススメ"
-      ],
-      "summary": "鼎談 観世清和 × 野村萬斎 × 松久保伽秀(薬師寺執事長) / 狂言「蝸牛」野村裕基 / 能「清経替之型」観世三郎太",
-      "url": "https://nohgoyomi.com/performances/keisho-%e7%b6%99%e6%89%bf-vol-01/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/1-15-768x961.jpg",
-      "firstSeen": ""
-    },
     {
       "id": "88f0d2f52ae6",
       "title": "Candlelight by Fever",
@@ -2422,6 +2397,32 @@
       "firstSeen": "2026-12-01"
     },
     {
+      "id": "dc9d470700b2",
+      "title": "国立能楽堂 2月企画公演 因幡堂・大江山 ◎絵巻物と能",
+      "date": "2027-02-25",
+      "dateLabel": "2027年2月25日(木)",
+      "time": "18:30（開場17:30）",
+      "venue": "国立能楽堂",
+      "prefecture": "東京",
+      "region": "全国",
+      "programs": [
+        "狂言「因幡堂」山本則秀",
+        "能「大江山替之型」観世喜正"
+      ],
+      "price": "",
+      "tags": [
+        "編集部のイレコミ！",
+        "初心者オススメ",
+        "多国語対応あり",
+        "学生割引あり"
+      ],
+      "summary": "狂言「因幡堂」山本則秀 / 能「大江山替之型」観世喜正",
+      "url": "https://nohgoyomi.com/performances/%e5%9b%bd%e7%ab%8b%e8%83%bd%e6%a5%bd%e5%a0%82%e3%80%802%e6%9c%88%e4%bc%81%e7%94%bb%e5%85%ac%e6%bc%94/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/12/R0902_omo.jpg",
+      "firstSeen": "2026-12-24"
+    },
+    {
       "id": "99ebcccdae99",
       "title": "第７２回 同明会能",
       "date": "2027-02-27",
@@ -2482,6 +2483,26 @@
       "source": "西宮能楽堂",
       "image": "https://nishinomiya-noh.jp/wp/wp-content/uploads/2026/11/27_03-1-scaled.jpg",
       "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "b3e0abaf124f",
+      "title": "民謡ライブ『津軽の本気』～津軽芸能チャンピオン競演～",
+      "date": "2027-03-07",
+      "dateLabel": "2027年3月7日(日)",
+      "time": "14時開演（13時15分開場）",
+      "venue": "大津市伝統芸能会館",
+      "prefecture": "滋賀",
+      "region": "関西",
+      "programs": [],
+      "price": "前売 3,500円",
+      "tags": [
+        "大津市伝統芸能会館"
+      ],
+      "summary": "津軽民謡業界最前線、若手チャンピオン達による実力者ぞろいの「津軽三味線」「津軽民謡」「津軽手踊り」「横笛」鳥肌級の感動の三味線の音色とともに日本人の響きをここ近江でご堪能いただけるNEW民謡ライブ!!",
+      "url": "https://www.otsu-dengei.jp/pdf/performance/20270307.pdf",
+      "source": "大津市伝統芸能会館",
+      "image": "",
+      "firstSeen": "2026-12-24"
     },
     {
       "id": "51e9b33ac1c5",
