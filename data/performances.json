@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026年12月25日 10:00",
-  "totalCount": 105,
-  "kansaiCount": 64,
-  "newCount": 2,
+  "updatedAt": "2026年12月26日 09:49",
+  "totalCount": 103,
+  "kansaiCount": 62,
+  "newCount": 1,
   "sources": [
     {
       "name": "大槻能楽堂",
@@ -21,12 +21,12 @@
     },
     {
       "name": "京都観世会館",
-      "count": 13,
+      "count": 12,
       "status": "ok"
     },
     {
       "name": "金剛能楽堂",
-      "count": 8,
+      "count": 7,
       "status": "ok"
     },
     {
@@ -61,84 +61,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "804232dc41d7",
-      "title": "京都能楽養成会",
-      "date": "2026-12-25",
-      "dateLabel": "2026年12月25日(金)",
-      "time": "",
-      "venue": "京都観世会館",
-      "prefecture": "京都",
-      "region": "関西",
-      "programs": [],
-      "price": "",
-      "tags": [
-        "観世流",
-        "無料公演"
-      ],
-      "summary": "京都観世会館での無料公演です。",
-      "url": "https://kyoto-kanze.jp/show_info/schedule/",
-      "source": "京都観世会館",
-      "image": "",
-      "firstSeen": ""
-    },
-    {
-      "id": "41ddd9576e64",
-      "title": "国立能楽堂 12月企画公演 木六駄・籠太鼓 ◎蝋燭の灯りによる",
-      "date": "2026-12-25",
-      "dateLabel": "2026年12月25日(金)",
-      "time": "",
-      "venue": "国立能楽堂",
-      "prefecture": "東京",
-      "region": "全国",
-      "programs": [
-        "おはなし「庶民のたのしみ―謡講―」井上嘉介",
-        "謡講形式の独吟「花月サシ・クセ」",
-        "替謡（「山姥」より）「飲まん姥」",
-        "素謡（一部）「玄象」",
-        "狂言「木六駄」大藏彌太郎",
-        "能「籠太鼓」辻井八郎"
-      ],
-      "price": "",
-      "tags": [
-        "初心者オススメ",
-        "多国語対応あり",
-        "学生割引あり"
-      ],
-      "summary": "おはなし「庶民のたのしみ―謡講―」井上嘉介 / 謡講形式の独吟「花月サシ・クセ」 / 替謡（「山姥」より）「飲まん姥」 / 素謡（一部）「玄象」 / 狂言「木六駄」大藏彌太郎 / 能「籠太鼓」辻井八郎",
-      "url": "https://nohgoyomi.com/performances/%e5%9b%bd%e7%ab%8b%e8%83%bd%e6%a5%bd%e5%a0%82%e3%80%8012%e6%9c%88%e4%bc%81%e7%94%bb%e5%85%ac%e6%bc%94/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/R0812_omo.jpg",
-      "firstSeen": ""
-    },
-    {
-      "id": "d1ccd098b386",
-      "title": "三ノ会 京都",
-      "date": "2026-12-25",
-      "dateLabel": "2026年12月25日(金)",
-      "time": "19:00開演（18:00開場）",
-      "venue": "金剛能楽堂",
-      "prefecture": "京都",
-      "region": "関西",
-      "programs": [
-        "狂言「察化」茂山千三郎 ほか",
-        "狂言「附子」茂山郁馬 ほか",
-        "狂言「木六駄」茂山千三郎 ほか",
-        "> 公演情報詳細",
-        "チラシ・ポスター",
-        "> お申込み方法"
-      ],
-      "price": "能への誘い・歴史 観阿弥・世阿弥 / 能の⼤成へ / 能舞台のおはなし / 能⾯のおはなし",
-      "tags": [
-        "金剛流",
-        "金剛能楽堂"
-      ],
-      "summary": "狂言「察化」茂山千三郎 ほか / 狂言「附子」茂山郁馬 ほか / 狂言「木六駄」茂山千三郎 ほか / > 公演情報詳細 / チラシ・ポスター / > お申込み方法",
-      "url": "https://kongou-net.com/schedule/202612.html",
-      "source": "金剛能楽堂",
-      "image": "",
-      "firstSeen": "2026-12-01"
-    },
     {
       "id": "9dc5e8ec88b4",
       "title": "Candlelight コンサート",
@@ -2445,6 +2367,31 @@
       "source": "能暦",
       "image": "https://nohgoyomi.com/wp-content/uploads/2026/12/R0902_omo.jpg",
       "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "a6a8b5f04d5e",
+      "title": "渋谷能 第三夜 観世流",
+      "date": "2027-02-26",
+      "dateLabel": "2027年2月26日(金)",
+      "time": "18:30（開場18:00）",
+      "venue": "セルリアンタワー能楽堂",
+      "prefecture": "東京",
+      "region": "全国",
+      "programs": [
+        "解説金子直樹",
+        "能「隅田川」鵜澤光"
+      ],
+      "price": "",
+      "tags": [
+        "初心者オススメ",
+        "解説・事前講座あり",
+        "学生割引あり"
+      ],
+      "summary": "解説金子直樹 / 能「隅田川」鵜澤光",
+      "url": "https://nohgoyomi.com/performances/%e6%b8%8b%e8%b0%b7%e8%83%bd%e3%80%80%e7%ac%ac%e4%b8%89%e5%a4%9c%e3%80%80%e8%a6%b3%e4%b8%96%e6%b5%81/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/11/d0585f83694e69e64afc43b24fe2d621.jpg",
+      "firstSeen": "2026-12-26"
     },
     {
       "id": "99ebcccdae99",
