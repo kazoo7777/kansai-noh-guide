@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026年12月26日 09:49",
-  "totalCount": 103,
-  "kansaiCount": 62,
-  "newCount": 1,
+  "updatedAt": "2026年12月27日 09:17",
+  "totalCount": 102,
+  "kansaiCount": 61,
+  "newCount": 4,
   "sources": [
     {
       "name": "大槻能楽堂",
-      "count": 22,
+      "count": 21,
       "status": "ok"
     },
     {
@@ -21,7 +21,7 @@
     },
     {
       "name": "京都観世会館",
-      "count": 12,
+      "count": 11,
       "status": "ok"
     },
     {
@@ -41,7 +41,7 @@
     },
     {
       "name": "湊川神社 神能殿",
-      "count": 3,
+      "count": 4,
       "status": "ok"
     },
     {
@@ -61,117 +61,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "9dc5e8ec88b4",
-      "title": "Candlelight コンサート",
-      "date": "2026-12-26",
-      "dateLabel": "2026年12月26日(土)",
-      "time": "",
-      "venue": "京都観世会館",
-      "prefecture": "京都",
-      "region": "関西",
-      "programs": [],
-      "price": "",
-      "tags": [
-        "観世流",
-        "有料公演"
-      ],
-      "summary": "京都観世会館での有料公演です。",
-      "url": "https://kyoto-kanze.jp/show_info/schedule/",
-      "source": "京都観世会館",
-      "image": "",
-      "firstSeen": ""
-    },
-    {
-      "id": "8c2b75f86281",
-      "title": "満席となりましたので、ご予約の受付は終了いたしました 子どもも大人も楽しめる 無料公演 能「土蜘蛛」 会場 豊中市立文化芸術センター 中ホール（アクア文化ホール）",
-      "date": "2026-12-26",
-      "dateLabel": "2026年12月26日(土)",
-      "time": "13:00〜14:30",
-      "venue": "山本能楽堂",
-      "prefecture": "大阪",
-      "region": "関西",
-      "programs": [],
-      "price": "",
-      "tags": [
-        "山本能楽堂主催",
-        "能",
-        "狂言"
-      ],
-      "summary": "日時：2026-12-26 13:00〜14:30 / 料金：入場無料 ※要予約 ※未就学児のご入場はご遠慮いただいております。",
-      "url": "https://www.noh-theater.com/scheduledetails.php?id=574",
-      "source": "山本能楽堂",
-      "image": "https://www.noh-theater.com/pamphlets/toyonaka_tsuchigumo_omote_20261226.jpg",
-      "firstSeen": "2026-12-21"
-    },
-    {
-      "id": "2ca84c8f8d9b",
-      "title": "令和8年度 大阪能楽養成会研究発表会 第3回",
-      "date": "2026-12-26",
-      "dateLabel": "2026年12月26日(土)",
-      "time": "14:00",
-      "venue": "大槻能楽堂",
-      "prefecture": "大阪",
-      "region": "関西",
-      "programs": [
-        "能 観世流「経正」長山芽生",
-        "狂言「茫々頭」小西玲央",
-        "能 金春流「鵜飼」金春嘉織"
-      ],
-      "price": "無料",
-      "tags": [
-        "大槻能楽堂"
-      ],
-      "summary": "能 観世流「経正」長山芽生 狂言「茫々頭」小西玲央 能 金春流「鵜飼」金春嘉織",
-      "url": "https://noh-kyogen.com/schedule/?cal_year=2026&cal_month=12#event-2907",
-      "source": "大槻能楽堂",
-      "image": "",
-      "firstSeen": "2026-11-29"
-    },
-    {
-      "id": "937a811491f6",
-      "title": "能狂言 刀剣乱舞 妖蜘蛛編（東京・昼）",
-      "date": "2026-12-26",
-      "dateLabel": "2026年12月26日(土)",
-      "time": "14:00（開場13:00）",
-      "venue": "国立能楽堂",
-      "prefecture": "東京",
-      "region": "全国",
-      "programs": [
-        "能狂言「刀剣乱舞 妖蜘蛛編」"
-      ],
-      "price": "",
-      "tags": [
-        "初心者オススメ"
-      ],
-      "summary": "能狂言「刀剣乱舞 妖蜘蛛編」",
-      "url": "https://nohgoyomi.com/performances/%e8%83%bd%e7%8b%82%e8%a8%80-%e5%88%80%e5%89%a3%e4%b9%b1%e8%88%9e%e3%80%80%e5%a6%96%e8%9c%98%e8%9b%9b%e7%b7%a8%ef%bc%88%e6%9d%b1%e4%ba%ac%e3%83%bb%e6%98%bc%ef%bc%89/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/1.png",
-      "firstSeen": ""
-    },
-    {
-      "id": "413464197a88",
-      "title": "能狂言 刀剣乱舞 妖蜘蛛編（東京・夜）",
-      "date": "2026-12-26",
-      "dateLabel": "2026年12月26日(土)",
-      "time": "18:00（開場17:00）",
-      "venue": "国立能楽堂",
-      "prefecture": "東京",
-      "region": "全国",
-      "programs": [
-        "能狂言「刀剣乱舞 妖蜘蛛編」"
-      ],
-      "price": "",
-      "tags": [
-        "初心者オススメ"
-      ],
-      "summary": "能狂言「刀剣乱舞 妖蜘蛛編」",
-      "url": "https://nohgoyomi.com/performances/%e8%83%bd%e7%8b%82%e8%a8%80-%e5%88%80%e5%89%a3%e4%b9%b1%e8%88%9e%e3%80%80%e5%a6%96%e8%9c%98%e8%9b%9b%e7%b7%a8%ef%bc%88%e6%9d%b1%e4%ba%ac%e3%83%bb%e5%a4%9c%ef%bc%89/",
-      "source": "能暦",
-      "image": "https://nohgoyomi.com/wp-content/uploads/2026/10/1.png",
-      "firstSeen": "2026-11-28"
-    },
     {
       "id": "65ce5bdb17b7",
       "title": "片山定期能 12月公演",
@@ -630,6 +519,28 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "1a9eb9e28139",
+      "title": "令和九年度 三輪流日本舞踊公演",
+      "date": "2027-01-10",
+      "dateLabel": "2027年1月10日(日)",
+      "time": "11:30",
+      "venue": "大槻能楽堂",
+      "prefecture": "大阪",
+      "region": "関西",
+      "programs": [
+        "「英執着獅子」「熊野」ほか全15曲"
+      ],
+      "price": "入場無料",
+      "tags": [
+        "大槻能楽堂"
+      ],
+      "summary": "「英執着獅子」「熊野」ほか全15曲",
+      "url": "https://noh-kyogen.com/schedule/?cal_year=2027&cal_month=1#event-3111",
+      "source": "大槻能楽堂",
+      "image": "",
+      "firstSeen": "2026-12-25"
+    },
+    {
       "id": "72b97ef0b757",
       "title": "1月のたにまち能 能公演 於 山本能楽堂 大阪",
       "date": "2027-01-10",
@@ -703,28 +614,6 @@
       "source": "能暦",
       "image": "https://nohgoyomi.com/wp-content/uploads/2026/11/9ad2e5f282d65c7dcc24e6f1d16bd72f.jpg",
       "firstSeen": "2026-12-06"
-    },
-    {
-      "id": "1a9eb9e28139",
-      "title": "令和九年度 三輪流日本舞踊公演",
-      "date": "2027-01-10",
-      "dateLabel": "2027年1月10日(日)",
-      "time": "13:30",
-      "venue": "大槻能楽堂",
-      "prefecture": "大阪",
-      "region": "関西",
-      "programs": [
-        "「英執着獅子」「熊野」ほか全15曲"
-      ],
-      "price": "入場無料",
-      "tags": [
-        "大槻能楽堂"
-      ],
-      "summary": "「英執着獅子」「熊野」ほか全15曲",
-      "url": "https://noh-kyogen.com/schedule/?cal_year=2027&cal_month=1#event-3111",
-      "source": "大槻能楽堂",
-      "image": "",
-      "firstSeen": "2026-12-25"
     },
     {
       "id": "84d68b648a6b",
@@ -1109,6 +998,29 @@
       "source": "大槻能楽堂",
       "image": "",
       "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "81330b4e1cc0",
+      "title": "100周年記念 初心者のための上方伝統芸能ナイト 高砂特別公演 「能」「上方舞」「落語」「素浄瑠璃」（日・英解説 英語字幕付き）於 山本能楽堂 大阪",
+      "date": "2027-01-17",
+      "dateLabel": "2027年1月17日(日)",
+      "time": "15:00〜17:00",
+      "venue": "山本能楽堂",
+      "prefecture": "大阪",
+      "region": "関西",
+      "programs": [],
+      "price": "",
+      "tags": [
+        "その他古典芸能",
+        "インバウンド向け",
+        "山本能楽堂主催",
+        "初心者向け"
+      ],
+      "summary": "日時：2027-01-17 15:00〜17:00 / 料金：一般：6,000円 学生：3,000円 （全席自由席） ※要予約 ※未就学児のご入場はご遠慮いただいております",
+      "url": "https://www.noh-theater.com/scheduledetails.php?id=578",
+      "source": "山本能楽堂",
+      "image": "https://www.noh-theater.com/pamphlets/night_takasago_omote_20270117.jpg",
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "59851d06cc40",
@@ -2241,6 +2153,27 @@
       "firstSeen": "2026-12-01"
     },
     {
+      "id": "60c3a8b92248",
+      "title": "第２回 解説付き 琉球舞踊公演",
+      "date": "2027-02-21",
+      "dateLabel": "2027年2月21日(日)",
+      "time": "",
+      "venue": "湊川神社 神能殿",
+      "prefecture": "兵庫",
+      "region": "関西",
+      "programs": [],
+      "price": "",
+      "tags": [
+        "湊川神社 神能殿",
+        "公演会"
+      ],
+      "summary": "",
+      "url": "https://www.minatogawajinja.or.jp/shinnouden/event/11825/",
+      "source": "湊川神社 神能殿",
+      "image": "https://www.minatogawajinja.or.jp/wp-content/themes/mntgwjj/assets/img/common/no_image.jpg",
+      "firstSeen": "2026-12-27"
+    },
+    {
       "id": "087433772791",
       "title": "第67回 式能 【第一部】",
       "date": "2027-02-21",
@@ -2413,6 +2346,60 @@
       "source": "京都観世会館",
       "image": "",
       "firstSeen": "2026-11-30"
+    },
+    {
+      "id": "28154e9bc37c",
+      "title": "国立能楽堂 2月普及公演 悪太郎・是界",
+      "date": "2027-02-27",
+      "dateLabel": "2027年2月27日(土)",
+      "time": "13:00（開場12:00）",
+      "venue": "国立能楽堂",
+      "prefecture": "東京",
+      "region": "全国",
+      "programs": [
+        "解説・能楽あんない「響き合う絵巻と能」小林健二",
+        "狂言「悪太郎」小笠原由祠",
+        "能「是界」山井綱雄"
+      ],
+      "price": "",
+      "tags": [
+        "初心者オススメ",
+        "多国語対応あり",
+        "解説・事前講座あり",
+        "学生割引あり"
+      ],
+      "summary": "解説・能楽あんない「響き合う絵巻と能」小林健二 / 狂言「悪太郎」小笠原由祠 / 能「是界」山井綱雄",
+      "url": "https://nohgoyomi.com/performances/%e5%9b%bd%e7%ab%8b%e8%83%bd%e6%a5%bd%e5%a0%82%e3%80%802%e6%9c%88%e6%99%ae%e5%8f%8a%e5%85%ac%e6%bc%94/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/12/R0902_omo.jpg",
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "2d3dd0d57804",
+      "title": "若竹能 2月公演",
+      "date": "2027-02-27",
+      "dateLabel": "2027年2月27日(土)",
+      "time": "13:00（開場12:30）",
+      "venue": "矢来能楽堂",
+      "prefecture": "東京",
+      "region": "全国",
+      "programs": [
+        "能「花筐」坂真太郎",
+        "仕舞「淡路」石井寛人",
+        "仕舞「田村キリ」筒井陽子",
+        "仕舞「三輪」観世喜正",
+        "仕舞「善界」奥川恒成",
+        "能「小鍛冶」金子仁智翔"
+      ],
+      "price": "",
+      "tags": [
+        "学生割引あり"
+      ],
+      "summary": "能「花筐」坂真太郎 / 仕舞「淡路」石井寛人 / 仕舞「田村キリ」筒井陽子 / 仕舞「三輪」観世喜正 / 仕舞「善界」奥川恒成 / 能「小鍛冶」金子仁智翔",
+      "url": "https://nohgoyomi.com/performances/%e8%8b%a5%e7%ab%b9%e8%83%bd%e3%80%802%e6%9c%88%e5%85%ac%e6%bc%94/",
+      "source": "能暦",
+      "image": "https://nohgoyomi.com/wp-content/uploads/2026/12/d0a2f5787a0776a4e11f29b7e2aa965f.jpg",
+      "firstSeen": "2026-12-27"
     },
     {
       "id": "4e43fba095d7",
