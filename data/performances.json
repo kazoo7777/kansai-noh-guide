@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2027年01月01日 10:46",
-  "totalCount": 113,
-  "kansaiCount": 72,
-  "newCount": 10,
+  "updatedAt": "2027年01月02日 10:47",
+  "totalCount": 110,
+  "kansaiCount": 70,
+  "newCount": 0,
   "sources": [
     {
       "name": "大槻能楽堂",
@@ -21,12 +21,12 @@
     },
     {
       "name": "京都観世会館",
-      "count": 16,
+      "count": 15,
       "status": "ok"
     },
     {
       "name": "金剛能楽堂",
-      "count": 7,
+      "count": 6,
       "status": "ok"
     },
     {
@@ -51,7 +51,7 @@
     },
     {
       "name": "能楽協会",
-      "count": 2,
+      "count": 1,
       "status": "ok"
     },
     {
@@ -61,68 +61,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "9db93c570e70",
-      "title": "京都観世会 謡初式",
-      "date": "2027-01-01",
-      "dateLabel": "2027年1月1日(金)",
-      "time": "",
-      "venue": "京都観世会館",
-      "prefecture": "京都",
-      "region": "関西",
-      "programs": [],
-      "price": "",
-      "tags": [
-        "観世流",
-        "京都観世会自主公演"
-      ],
-      "summary": "京都観世会館での京都観世会自主公演です。",
-      "url": "https://kyoto-kanze.jp/show_info/20270101show_meeting/",
-      "source": "京都観世会館",
-      "image": "",
-      "firstSeen": ""
-    },
-    {
-      "id": "b8d8b8c27f41",
-      "title": "名古屋能楽堂 正月特別公演",
-      "date": "2027-01-01",
-      "dateLabel": "2027年1月1日(金)",
-      "time": "",
-      "venue": "公式サイト参照",
-      "prefecture": "愛知",
-      "region": "全国",
-      "programs": [],
-      "price": "",
-      "tags": [
-        "能楽協会主催"
-      ],
-      "summary": "null",
-      "url": "https://www.nohgaku.or.jp/performance/nagoya-202701",
-      "source": "能楽協会",
-      "image": "https://www.nohgaku.or.jp/hubfs/nagoya_202701.jpg",
-      "firstSeen": ""
-    },
-    {
-      "id": "85f0b8a25259",
-      "title": "平安神宮元旦奉納",
-      "date": "2027-01-01",
-      "dateLabel": "2027年1月1日(金)",
-      "time": "13：00始",
-      "venue": "平安神宮・神楽殿",
-      "prefecture": "京都",
-      "region": "関西",
-      "programs": [],
-      "price": "> 公演情報詳細 / チラシ・ポスター / > お申込み方法",
-      "tags": [
-        "金剛流",
-        "金剛能楽堂"
-      ],
-      "summary": "",
-      "url": "https://kongou-net.com/schedule/202701.html",
-      "source": "金剛能楽堂",
-      "image": "",
-      "firstSeen": "2027-01-01"
-    },
     {
       "id": "046a5509286e",
       "title": "観世会定期能 1月",
